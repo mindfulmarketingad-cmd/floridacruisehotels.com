@@ -15,62 +15,73 @@ const KEY = process.env.VIATOR_API_KEY;
 const BASE = (process.env.VIATOR_API_BASE || "https://api.viator.com/partner").replace(/\/$/, "");
 const OUT = "data/viator-products.json";
 const STRICT = process.env.VIATOR_FETCH_STRICT === "1";
-const PER_QUERY = 8;
+const PER_QUERY = 20;
+const DESTINATION_POOL = 50;
 const PER_PORT = 12;
 
 const PORTS = [
   {
     slug: "port-canaveral",
     searches: [
+      { destination: "22936", term: "Port Canaveral cruise transfer" },
+      { destination: "22936", term: "Port Canaveral shuttle" },
       { destination: "22936", term: "Port Canaveral" },
-      { destination: "663", term: "Kennedy Space Center" },
-      { destination: "22936", term: "cruise transfer" },
+      { destination: "663", term: "Kennedy Space Center from cruise port" },
+      { destination: "22936", term: "Cocoa Beach cruise excursion" },
     ],
   },
   {
     slug: "portmiami",
     searches: [
-      { destination: "662", term: "Everglades airboat" },
       { destination: "662", term: "Miami cruise port transfer" },
-      { destination: "662", term: "Biscayne" },
+      { destination: "662", term: "PortMiami shuttle" },
+      { destination: "662", term: "Miami cruise" },
+      { destination: "662", term: "Miami shore excursion" },
     ],
   },
   {
     slug: "port-everglades",
     searches: [
-      { destination: "660", term: "Everglades airboat" },
+      { destination: "660", term: "Port Everglades cruise transfer" },
+      { destination: "660", term: "Fort Lauderdale cruise port shuttle" },
       { destination: "660", term: "Fort Lauderdale cruise" },
-      { destination: "660", term: "Las Olas" },
+      { destination: "660", term: "Fort Lauderdale shore excursion" },
     ],
   },
   {
     slug: "port-tampa-bay",
     searches: [
+      { destination: "666", term: "Tampa cruise port transfer" },
+      { destination: "666", term: "Tampa cruise shuttle" },
       { destination: "666", term: "Tampa cruise" },
-      { destination: "666", term: "dolphin" },
-      { destination: "666", term: "Florida Aquarium" },
+      { destination: "666", term: "Tampa shore excursion" },
     ],
   },
   {
     slug: "jaxport",
     searches: [
+      { destination: "4373", term: "Jacksonville cruise port transfer" },
+      { destination: "4373", term: "Jacksonville cruise" },
+      { destination: "4373", term: "Jacksonville shore excursion" },
       { destination: "4373", term: "St. Augustine" },
-      { destination: "4373", term: "Jacksonville" },
     ],
   },
   {
     slug: "port-of-palm-beach",
     searches: [
+      { destination: "24204", term: "Port of Palm Beach cruise transfer" },
+      { destination: "24204", term: "Palm Beach cruise" },
+      { destination: "24204", term: "Palm Beach shore excursion" },
       { destination: "24204", term: "Peanut Island" },
-      { destination: "24204", term: "Palm Beach" },
     ],
   },
   {
     slug: "key-west",
     searches: [
-      { destination: "661", term: "snorkel" },
-      { destination: "661", term: "sunset sail" },
-      { destination: "661", term: "Key West" },
+      { destination: "661", term: "Key West cruise port" },
+      { destination: "661", term: "Key West shore excursion" },
+      { destination: "661", term: "Key West snorkel" },
+      { destination: "661", term: "Key West sunset sail" },
     ],
   },
 ];
@@ -165,17 +176,34 @@ function trimProduct(p) {
   };
 }
 
+let freetextSort = "REVIEW_AVG_RATING";
+
 async function searchTerm(destination, term) {
-  const data = await api("/search/freetext", {
-    method: "POST",
-    body: {
-      searchTerm: term,
-      productFiltering: { destination },
-      productSorting: { sort: "TRAVELER_RATING", order: "DESCENDING" },
-      searchTypes: [{ searchType: "PRODUCTS", pagination: { start: 1, count: PER_QUERY } }],
-      currency: "USD",
-    },
-  });
+  const request = () =>
+    api("/search/freetext", {
+      method: "POST",
+      body: {
+        searchTerm: term,
+        productFiltering: { destination },
+        // /search/freetext rejects TRAVELER_RATING ("Invalid sort"); REVIEW_AVG_RATING is the
+        // freetext sort used by the Orlando/Boulder scripts. Dropped if it still gets a 400.
+        ...(freetextSort ? { productSorting: { sort: freetextSort, order: "DESCENDING" } } : {}),
+        searchTypes: [{ searchType: "PRODUCTS", pagination: { start: 1, count: PER_QUERY } }],
+        currency: "USD",
+      },
+    });
+  let data;
+  try {
+    data = await request();
+  } catch (err) {
+    if (freetextSort && /Invalid sort/i.test(err.message)) {
+      console.warn(`freetext rejected sort ${freetextSort}; retrying without productSorting`);
+      freetextSort = null;
+      data = await request();
+    } else {
+      throw err;
+    }
+  }
   return data?.products?.results || [];
 }
 
@@ -185,48 +213,173 @@ async function searchDestination(destination) {
     body: {
       filtering: { destination },
       sorting: { sort: "TRAVELER_RATING", order: "DESCENDING" },
-      pagination: { start: 1, count: PER_QUERY },
+      pagination: { start: 1, count: DESTINATION_POOL },
       currency: "USD",
     },
   });
   return data?.products || [];
 }
 
+// --- Relevance + dedupe helpers -------------------------------------------
+
+// Strong cruise-intent words in the title.
+const STRONG_CRUISE = [
+  /\bcruise\b/i,
+  /\bcruise (port|terminal|ship)\b/i,
+  /\bshore excursion/i,
+  /\bport (transfer|shuttle)\b/i,
+  /\b(transfer|shuttle)\b.*\bport\b/i,
+  /\bport\b.*\b(transfer|shuttle)\b/i,
+  /\bport (canaveral|everglades|miami)\b/i,
+  /\bportmiami\b/i,
+  /\bjaxport\b/i,
+  /\breturn to (the )?(cruise )?ship\b/i,
+];
+// Pre/post-cruise friendly day trips (weaker signal).
+const PRE_POST_CRUISE = [
+  /\bkennedy space center\b/i,
+  /\bksc\b/i,
+  /\bairport\b.*\b(transfer|shuttle)\b/i,
+  /\b(transfer|shuttle)\b.*\bairport\b/i,
+];
+
+function cruiseScore(product) {
+  const title = product.title || "";
+  let score = 0;
+  if (STRONG_CRUISE.some((re) => re.test(title))) score += 3;
+  if (PRE_POST_CRUISE.some((re) => re.test(title))) score += 2;
+  if (/\b(transfer|shuttle)\b/i.test(title)) score += 1;
+  return score;
+}
+
+const TITLE_STOPWORDS = new Set([
+  "a", "an", "the", "and", "with", "in", "of", "for", "to", "from", "at", "on", "by", "or",
+  "private", "tour", "tours", "experience",
+]);
+
+function titleTokens(title) {
+  return new Set(
+    (title || "")
+      .toLowerCase()
+      .replace(/&/g, " and ")
+      .replace(/[^a-z0-9]+/g, " ")
+      .split(" ")
+      .filter((w) => w && !TITLE_STOPWORDS.has(w)),
+  );
+}
+
+function supplierId(productCode) {
+  return String(productCode || "").split("P")[0];
+}
+
+// Near-identical titles within a port: one token set contains the other, and they share the
+// same supplier (e.g. "4 hour Fishing Charter" vs "4 hour Fishing Charter with a Tampa Native"),
+// or the Jaccard overlap is very high.
+function titlesNearIdentical(a, b) {
+  const ta = titleTokens(a.title);
+  const tb = titleTokens(b.title);
+  if (!ta.size || !tb.size) return false;
+  const inter = [...ta].filter((w) => tb.has(w)).length;
+  const union = new Set([...ta, ...tb]).size;
+  const contained = inter === Math.min(ta.size, tb.size) && Math.min(ta.size, tb.size) >= 2;
+  if (contained && supplierId(a.productCode) === supplierId(b.productCode)) return true;
+  return inter / union >= 0.8;
+}
+
+function quality(product) {
+  const rating = typeof product.rating === "number" ? product.rating : 0;
+  const reviews = typeof product.reviewCount === "number" ? product.reviewCount : 0;
+  return rating * Math.log10(reviews + 10);
+}
+
+function rankCandidates(list) {
+  return [...list].sort((a, b) => cruiseScore(b) - cruiseScore(a) || quality(b) - quality(a));
+}
+
+class PortCollector {
+  constructor() {
+    this.codes = new Set();
+    this.items = [];
+  }
+  // Returns true if added, false if duplicate (by code or near-identical title).
+  tryAdd(product, source) {
+    if (this.codes.has(product.productCode)) return false;
+    if (this.items.some((existing) => titlesNearIdentical(existing, product))) return false;
+    this.codes.add(product.productCode);
+    this.items.push({ ...product, source });
+    return true;
+  }
+  get size() {
+    return this.items.length;
+  }
+}
+
 const ports = {};
+let keywordFailures = 0;
 try {
   for (const port of PORTS) {
-    const seen = new Set();
-    const products = [];
-    const add = (raw) => {
-      for (const item of raw) {
-        const trimmed = trimProduct(item);
-        if (!trimmed || seen.has(trimmed.productCode)) continue;
-        seen.add(trimmed.productCode);
-        products.push(trimmed);
-        if (products.length >= PER_PORT) return;
-      }
-    };
+    const keywordPool = [];
+    const keywordCodes = new Set();
+    let keywordOk = 0;
     for (const search of port.searches) {
-      if (products.length >= PER_PORT) break;
       try {
-        add(await searchTerm(search.destination, search.term));
+        const raw = await searchTerm(search.destination, search.term);
+        keywordOk += 1;
+        for (const item of raw) {
+          const trimmed = trimProduct(item);
+          if (!trimmed || keywordCodes.has(trimmed.productCode)) continue;
+          keywordCodes.add(trimmed.productCode);
+          keywordPool.push(trimmed);
+        }
+        console.log(`${port.slug} keyword "${search.term}": ${raw.length} results`);
       } catch (err) {
-        console.warn(`${port.slug} "${search.term}": ${err.message}`);
+        keywordFailures += 1;
+        console.warn(`${port.slug} keyword "${search.term}" failed: ${err.message}`);
       }
       await sleep(200);
     }
-    if (products.length < 4) {
+
+    const collector = new PortCollector();
+    for (const product of rankCandidates(keywordPool)) {
+      if (collector.size >= PER_PORT) break;
+      collector.tryAdd(product, "keyword");
+    }
+    const fromKeywords = collector.size;
+
+    let fromDestination = 0;
+    if (collector.size < PER_PORT) {
       try {
-        add(await searchDestination(port.searches[0].destination));
+        const raw = await searchDestination(port.searches[0].destination);
+        const pool = [];
+        for (const item of raw) {
+          const trimmed = trimProduct(item);
+          if (trimmed) pool.push(trimmed);
+        }
+        for (const product of rankCandidates(pool)) {
+          if (collector.size >= PER_PORT) break;
+          collector.tryAdd(product, "destination");
+        }
+        fromDestination = collector.size - fromKeywords;
       } catch (err) {
         console.warn(`${port.slug} destination search: ${err.message}`);
       }
     }
-    ports[port.slug] = products;
-    console.log(`${port.slug}: ${products.length} products`);
+
+    // Strip the internal source marker before saving.
+    ports[port.slug] = collector.items.map(({ source, ...rest }) => rest);
+    const cruiseRelevant = collector.items.filter((p) => cruiseScore(p) > 0).length;
+    console.log(
+      `${port.slug}: ${collector.size} products (${fromKeywords} keyword, ${fromDestination} destination fallback; ` +
+        `${cruiseRelevant} cruise-relevant; keyword searches ok ${keywordOk}/${port.searches.length})`,
+    );
   }
 } catch (err) {
   finish(1, `Viator fetch failed: ${err.message}`);
+}
+
+if (keywordFailures) {
+  // Surface broken keyword searches in CI instead of silently falling back.
+  finish(1, `${keywordFailures} keyword searches failed. Snapshot not updated.`);
 }
 
 const total = Object.values(ports).reduce((n, list) => n + list.length, 0);
