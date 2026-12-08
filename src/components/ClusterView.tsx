@@ -1,0 +1,190 @@
+import Link from "next/link";
+import { hotelsFor, portPath, ports } from "@/content";
+import type { ClusterPage, Port } from "@/content/types";
+import { CONTENT_REVIEWED } from "@/lib/config";
+import { absoluteUrl, breadcrumbJsonLd, faqJsonLd, type Crumb } from "@/lib/seo";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { FaqList } from "@/components/FaqList";
+import { HotelGrid } from "@/components/HotelGrid";
+import { JsonLd } from "@/components/JsonLd";
+import { PortSubnav } from "@/components/PortSubnav";
+import { Stay22Map } from "@/components/Stay22Map";
+import { ViatorList } from "@/components/ViatorList";
+
+function PlaceList({
+  title,
+  items,
+}: {
+  title: string;
+  items: Port["restaurants"];
+}) {
+  return (
+    <section className="place-list">
+      <h2>{title}</h2>
+      <ul>
+        {items.map((item) => (
+          <li key={item.name}>
+            <h3>{item.name}</h3>
+            <p className="eyebrow">{item.area}</p>
+            <p>{item.note}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+export function ClusterView({ port, page }: { port: Port; page: ClusterPage }) {
+  const path = portPath(port, page);
+  const crumbs: Crumb[] = [
+    { name: "Home", path: "/" },
+    { name: port.name, path: portPath(port) },
+  ];
+  if (page.slug) crumbs.push({ name: page.nav, path });
+
+  const hotels = hotelsFor(port, page.hotelTags);
+  const campaign = `${port.slug}_${page.slug || "overview"}`;
+  const map = page.map ?? { lat: port.lat, lng: port.lng, label: port.mapLabel, zoom: 13 };
+  const jsonLd: Record<string, unknown>[] = [breadcrumbJsonLd(crumbs)];
+  if (page.faqs && page.faqs.length > 0) jsonLd.push(faqJsonLd(page.faqs));
+  if (!page.slug) {
+    jsonLd.push({
+      "@context": "https://schema.org",
+      "@type": ["TouristDestination", "Place"],
+      name: port.name,
+      description: port.summary,
+      url: absoluteUrl(path),
+      touristType: "Cruise passengers",
+      geo: {
+        "@type": "GeoCoordinates",
+        latitude: port.lat,
+        longitude: port.lng,
+      },
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: port.city,
+        addressRegion: "FL",
+        addressCountry: "US",
+      },
+    });
+  }
+
+  return (
+    <>
+      <JsonLd data={jsonLd} />
+      <Breadcrumbs crumbs={crumbs} />
+      <article>
+        <header className="page-hero">
+          <p className="eyebrow">{page.kicker}</p>
+          <h1>{page.h1}</h1>
+          {page.intro.map((paragraph) => (
+            <p key={paragraph.slice(0, 48)} className="lede">
+              {paragraph}
+            </p>
+          ))}
+          <dl className="facts">
+            <div>
+              <dt>Airport</dt>
+              <dd>
+                {port.airportCode} · {port.airportName}
+              </dd>
+            </div>
+            <div>
+              <dt>Getting there</dt>
+              <dd>{port.driveSummary}</dd>
+            </div>
+            <div>
+              <dt>Lines</dt>
+              <dd>{port.cruiseLines.join(", ")}</dd>
+            </div>
+          </dl>
+          <p className="reviewed">Checked {CONTENT_REVIEWED}. Confirm details for your sailing.</p>
+        </header>
+        <PortSubnav port={port} current={page.slug} />
+        {page.sections.map((section) => (
+          <section key={section.heading} className="prose-section">
+            <h2>{section.heading}</h2>
+            {section.paragraphs.map((paragraph) => (
+              <p key={paragraph.slice(0, 64)}>{paragraph}</p>
+            ))}
+            {section.bullets ? (
+              <ul>
+                {section.bullets.map((bullet) => (
+                  <li key={bullet}>{bullet}</li>
+                ))}
+              </ul>
+            ) : null}
+            {section.links ? (
+              <ul className="text-links">
+                {section.links.map((link) => (
+                  <li key={link.href}>
+                    <Link href={link.href}>{link.label}</Link>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+          </section>
+        ))}
+        {(page.slug === "cruise-lines-and-terminals" || page.slug === "") && (
+          <section className="place-list">
+            <h2>Terminal addresses</h2>
+            <ul>
+              {port.terminals.map((terminal) => (
+                <li key={terminal.name}>
+                  <h3>{terminal.name}</h3>
+                  <p className="eyebrow">{terminal.address}</p>
+                  <p>{terminal.notes}</p>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+        {page.slug === "restaurants" ? (
+          <PlaceList title="Places to eat" items={port.restaurants} />
+        ) : null}
+        {page.slug === "things-to-do" ? (
+          <PlaceList title="Outings that fit a cruise timetable" items={port.activities} />
+        ) : null}
+        <HotelGrid
+          hotels={hotels}
+          title={page.hotelTitle ?? "Hotels to compare"}
+          intro={page.hotelIntro}
+          campaign={campaign}
+        />
+        {page.showMap !== false ? (
+          <Stay22Map
+            lat={map.lat}
+            lng={map.lng}
+            label={map.label}
+            zoom={map.zoom}
+            campaign={campaign}
+          />
+        ) : null}
+        <ViatorList picks={page.viator} />
+        {page.faqs ? <FaqList faqs={page.faqs} /> : null}
+        <section className="related">
+          <h2>More {port.shortName} guides</h2>
+          <ul className="text-links">
+            {port.pages
+              .filter((item) => item.slug !== page.slug)
+              .map((item) => (
+                <li key={item.slug || "overview"}>
+                  <Link href={portPath(port, item)}>{item.nav}</Link>
+                </li>
+              ))}
+          </ul>
+          <h2>Other Florida ports</h2>
+          <ul className="text-links">
+            {ports
+              .filter((item) => item.slug !== port.slug)
+              .map((item) => (
+                <li key={item.slug}>
+                  <Link href={portPath(item)}>{item.name}</Link>
+                </li>
+              ))}
+          </ul>
+        </section>
+      </article>
+    </>
+  );
+}
