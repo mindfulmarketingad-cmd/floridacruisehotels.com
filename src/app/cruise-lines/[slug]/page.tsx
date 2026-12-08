@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { ArticleView } from "@/components/ArticleView";
 import { allLines, getLine, getPort, linePath, portPath } from "@/content";
 import { pageMetadata } from "@/lib/seo";
+import { lineHero, photos } from "@/content/photos";
 
 export const dynamicParams = false;
 
@@ -38,6 +39,7 @@ export default async function CruiseLinePage({ params }: { params: Promise<{ slu
       ]}
       kicker={line.kicker}
       title={line.h1}
+      photo={photos[lineHero[line.slug]]}
       intro={line.intro}
       sections={line.sections}
       faqs={line.faqs}

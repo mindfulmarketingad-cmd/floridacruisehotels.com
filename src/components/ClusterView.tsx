@@ -10,6 +10,10 @@ import { JsonLd } from "@/components/JsonLd";
 import { PortSubnav } from "@/components/PortSubnav";
 import { Stay22Map } from "@/components/Stay22Map";
 import { ViatorList } from "@/components/ViatorList";
+import { ViatorProducts } from "@/components/ViatorProducts";
+import { SiteImage } from "@/components/SiteImage";
+import { photos, portHero, portInline, type PhotoKey } from "@/content/photos";
+import { productsForPage } from "@/lib/viator-catalog";
 
 function PlaceList({
   title,
@@ -43,6 +47,9 @@ export function ClusterView({ port, page }: { port: Port; page: ClusterPage }) {
   if (page.slug) crumbs.push({ name: page.nav, path });
 
   const hotels = hotelsFor(port, page.hotelTags);
+  const products = productsForPage(port.slug, page.slug);
+  const photoKey = (page.slug === "" ? portHero[port.slug] : portInline[port.slug]) as PhotoKey | undefined;
+  const photo = photoKey ? photos[photoKey] : undefined;
   const campaign = `${port.slug}_${page.slug || "overview"}`;
   const map = page.map ?? { lat: port.lat, lng: port.lng, label: port.mapLabel, zoom: 13 };
   const jsonLd: Record<string, unknown>[] = [breadcrumbJsonLd(crumbs)];
@@ -75,6 +82,11 @@ export function ClusterView({ port, page }: { port: Port; page: ClusterPage }) {
       <Breadcrumbs crumbs={crumbs} />
       <article>
         <header className="page-hero">
+          {photo ? (
+            <figure className="page-photo">
+              <SiteImage photo={photo} priority={page.slug === ""} sizes="(max-width: 800px) 100vw, 1120px" />
+            </figure>
+          ) : null}
           <p className="eyebrow">{page.kicker}</p>
           <h1>{page.h1}</h1>
           {page.intro.map((paragraph) => (
@@ -160,7 +172,7 @@ export function ClusterView({ port, page }: { port: Port; page: ClusterPage }) {
             campaign={campaign}
           />
         ) : null}
-        <ViatorList picks={page.viator} />
+        {products.length > 0 ? <ViatorProducts products={products} /> : <ViatorList picks={page.viator} />}
         {page.faqs ? <FaqList faqs={page.faqs} /> : null}
         <section className="related">
           <h2>More {port.shortName} guides</h2>

@@ -1,0 +1,47 @@
+name: Sync Viator products
+
+# Pulls port-relevant products from the Viator Partner API into
+# data/viator-products.json and commits the snapshot.
+# Secret name matches thingstodoorlando.com: VIATOR_API_KEY
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/fetch-viator.mjs
+      - .github/workflows/sync-viator.yml
+  schedule:
+    - cron: "0 9 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-viator
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch products
+        env:
+          VIATOR_API_KEY: ${{ secrets.VIATOR_API_KEY }}
+          VIATOR_FETCH_STRICT: "1"
+        run: node scripts/fetch-viator.mjs
+      - name: Commit snapshot
+        run: |
+          if [ -z "$(git status --porcelain -- data/viator-products.json)" ]; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add data/viator-products.json
+          git commit -m "Update Viator product snapshot"
+          git pull --rebase
+          git push

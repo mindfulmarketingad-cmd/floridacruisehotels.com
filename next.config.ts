@@ -76,6 +76,16 @@ const contentSecurityPolicy = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  images: {
+    formats: ["image/avif", "image/webp"],
+    remotePatterns: [
+      { protocol: "https", hostname: "media.tacdn.com" },
+      { protocol: "https", hostname: "media-cdn.tripadvisor.com" },
+      { protocol: "https", hostname: "hare-media-cdn.tripadvisor.com" },
+      { protocol: "https", hostname: "dynamic-media-cdn.tripadvisor.com" },
+      { protocol: "https", hostname: "media.viator.com" },
+    ],
+  },
   async headers() {
     return [
       {

@@ -23,11 +23,13 @@ export function pageMetadata(input: {
       siteName: SITE_NAME,
       locale: "en_US",
       type: "website",
+      images: [{ url: "/brand/og.png", width: 1200, height: 630, alt: SITE_NAME }],
     },
     twitter: {
-      card: "summary",
+      card: "summary_large_image",
       title: input.title,
       description: input.description,
+      images: ["/brand/og.png"],
     },
   };
 }

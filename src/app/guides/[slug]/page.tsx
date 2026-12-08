@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { ArticleView } from "@/components/ArticleView";
 import { allGuides, getGuide, guidePath } from "@/content";
 import { pageMetadata } from "@/lib/seo";
+import { guideHero, photos } from "@/content/photos";
 
 export const dynamicParams = false;
 
@@ -36,6 +37,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       intro={guide.intro}
       sections={guide.sections}
       faqs={guide.faqs}
+      photo={photos[guideHero[guide.slug]]}
     />
   );
 }

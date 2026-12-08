@@ -30,11 +30,21 @@ export const metadata: Metadata = {
   applicationName: SITE_NAME,
   authors: [{ name: "David F.", url: SITE_URL }],
   robots: { index: true, follow: true },
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "48x48" },
+      { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icons/icon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180" }],
+  },
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
     locale: "en_US",
+    images: [{ url: "/brand/og.png", width: 1200, height: 630, alt: SITE_NAME }],
   },
+  twitter: { card: "summary_large_image", images: ["/brand/og.png"] },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
@@ -46,7 +56,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           async
           src={ADSENSE_SCRIPT_SRC}
           crossOrigin="anonymous"
-          strategy="beforeInteractive"
+          strategy="afterInteractive"
           data-ad-client={ADSENSE_CLIENT}
         />
         <Header />

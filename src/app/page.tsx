@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { ports, portPath, allGuides, guidePath } from "@/content";
+import { photos, portHero } from "@/content/photos";
+import { SiteImage } from "@/components/SiteImage";
 import { FaqList } from "@/components/FaqList";
 import { JsonLd } from "@/components/JsonLd";
 import { Disclosure } from "@/components/Disclosure";
@@ -65,6 +67,11 @@ export default function HomePage() {
     <>
       <JsonLd data={[organization, website, faqJsonLd(faqs)]} />
       <section className="home-hero">
+        <div className="hero-media" aria-hidden="false">
+          <SiteImage photo={photos.cruiseShips} priority fill sizes="100vw" />
+        </div>
+        <div className="hero-scrim" aria-hidden="true" />
+        <div className="hero-copy">
         <p className="eyebrow">Florida cruise ports</p>
         <h1>A hotel for the night before the ship.</h1>
         <p>
@@ -76,6 +83,7 @@ export default function HomePage() {
         <p>
           Published by {PUBLISHER.name} in {PUBLISHER.locality}, {PUBLISHER.region}.
         </p>
+        </div>
         <svg className="wave" viewBox="0 0 1440 48" preserveAspectRatio="none" aria-hidden="true">
           <path fill="currentColor" d="M0 24c120 16 240 16 360 0s240-16 360 0 240 16 360 0 240-16 360 0v24H0z" />
         </svg>
@@ -88,6 +96,7 @@ export default function HomePage() {
           {ports.map((port) => (
             <li key={port.slug}>
               <Link className="port-card" href={portPath(port)}>
+                <SiteImage photo={photos[portHero[port.slug]]} sizes="(max-width: 700px) 100vw, 280px" />
                 <span className="port-code">{port.airportCode}</span>
                 <strong>{port.name}</strong>
                 <span>{port.summary}</span>
@@ -138,7 +147,9 @@ export default function HomePage() {
       </section>
 
       <section className="home-section">
-        <h2>Guides</h2>
+        <h2>
+          <Link href="/blog">From the blog</Link> and guides
+        </h2>
         <ul className="guide-grid">
           {allGuides.map((guide) => (
             <li key={guide.slug}>

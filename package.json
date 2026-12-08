@@ -4,6 +4,8 @@
   "description": "Affiliate hotel directory for Florida cruise ports.",
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/fetch-viator.mjs",
+    "fetch:viator": "node scripts/fetch-viator.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "tsc --noEmit"

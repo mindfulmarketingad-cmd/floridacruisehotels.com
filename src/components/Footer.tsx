@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Logo } from "@/components/Logo";
 import { ports, portPath, allGuides, guidePath } from "@/content";
 import { PUBLISHER } from "@/lib/config";
 
@@ -7,7 +8,7 @@ export function Footer() {
     <footer className="site-footer">
       <div className="footer-grid">
         <div>
-          <p className="footer-brand">Florida Cruise Hotels</p>
+          <Logo variant="footer" />
           <p>
             Hotel guides for the night before a Florida cruise, published by {PUBLISHER.name} in{" "}
             {PUBLISHER.locality}, {PUBLISHER.region}.
@@ -35,7 +36,13 @@ export function Footer() {
               </li>
             ))}
             <li>
+              <Link href="/blog">Blog</Link>
+            </li>
+            <li>
               <Link href="/cruise-lines">Cruise lines</Link>
+            </li>
+            <li>
+              <Link href="/credits">Photo credits</Link>
             </li>
           </ul>
         </div>

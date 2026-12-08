@@ -1,5 +1,6 @@
 import { assertMeta, metaProblems } from "@/content/meta";
 import type { ClusterPage, CruiseLine, Guide, Port } from "@/content/types";
+import { allTags, blogCategories, posts } from "@/content/blog";
 import guides from "@/content/guides";
 import lines from "@/content/lines";
 import canaveral from "@/content/ports/canaveral";
@@ -40,7 +41,7 @@ export type RouteEntry = {
   path: string;
   title: string;
   description: string;
-  kind: "home" | "page" | "port" | "guide" | "line";
+  kind: "home" | "page" | "port" | "guide" | "line" | "blog";
 };
 
 const staticPages: RouteEntry[] = [
@@ -56,6 +57,20 @@ const staticPages: RouteEntry[] = [
     title: "Florida cruise ports",
     description:
       "Compare Florida cruise ports and the hotels that match them, from Port Canaveral and PortMiami to JAXPORT and Key West.",
+    kind: "page",
+  },
+  {
+    path: "/blog",
+    title: "Florida cruise hotel blog",
+    description:
+      "Articles on Florida cruise hotels: park-and-cruise, port terminals, airport transfers, and the night before you sail.",
+    kind: "blog",
+  },
+  {
+    path: "/credits",
+    title: "Photo credits",
+    description:
+      "Unsplash and Pexels photos used on Florida Cruise Hotels, with source URLs and the licenses that allow reuse.",
     kind: "page",
   },
   {
@@ -135,6 +150,31 @@ function buildRoutes(): RouteEntry[] {
       title: line.title,
       description: line.description,
       kind: "line",
+    });
+  }
+  for (const post of posts) {
+    routes.push({
+      path: `/blog/${post.slug}`,
+      title: post.title,
+      description: post.description,
+      kind: "blog",
+    });
+  }
+  for (const category of blogCategories) {
+    routes.push({
+      path: `/blog/category/${category.slug}`,
+      title: category.title,
+      description: category.description,
+      kind: "blog",
+    });
+  }
+  for (const tag of allTags()) {
+    const label = tag.replaceAll("-", " ");
+    routes.push({
+      path: `/blog/tag/${tag}`,
+      title: `${label} cruise hotel posts`,
+      description: `Florida cruise hotel articles tagged ${label}, covering where to stay, how to reach the port, and what to confirm before you sail.`,
+      kind: "blog",
     });
   }
   for (const route of routes) {
