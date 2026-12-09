@@ -310,6 +310,7 @@ const port: Port = {
       hotelTitle: "Old Town and near-Old Town hotels",
       hotelIntro: "Harbor and south-end resorts. Stock Island is on the parking page.",
       showMap: true,
+      map: { lat: 24.5565, lng: -81.8015, label: "Old Town Key West", zoom: 14 },
     },
     {
       slug: "hotels-with-parking",

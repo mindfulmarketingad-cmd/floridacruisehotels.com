@@ -284,9 +284,9 @@ img, svg { height: auto; }
   border: 1px solid var(--line);
   border-radius: 16px;
   overflow: hidden;
-  min-height: 380px;
+  min-height: 460px;
 }
-.map-frame iframe { width: 100%; max-width: 100%; height: 420px; border: 0; display: block; }
+.map-frame iframe { width: 100%; max-width: 100%; height: 520px; border: 0; display: block; }
 .faq-list details {
   background: var(--card);
   border: 1px solid var(--line);
@@ -396,7 +396,7 @@ h1, h2, h3, p { overflow-wrap: anywhere; }
   .ports-panel { position: static; width: auto; box-shadow: none; grid-template-columns: 1fr; }
   .primary-nav > a, .ports-menu > summary { width: 100%; }
   .facts, .split, .footer-grid { grid-template-columns: 1fr; }
-  .map-frame iframe { height: 320px; }
+  .map-frame iframe { height: 460px; }
   h1 { font-size: 1.85rem; }
   .shell { padding-left: 1rem; padding-right: 1rem; }
   .home-hero { padding: 1.15rem; border-radius: 18px; }

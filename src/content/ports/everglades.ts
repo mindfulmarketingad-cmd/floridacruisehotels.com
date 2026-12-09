@@ -383,6 +383,7 @@ const port: Port = {
       hotelTitle: "On the 17th Street corridor",
       hotelIntro: "The core Port Everglades hotel list.",
       showMap: true,
+      map: { lat: 26.1005, lng: -80.1245, label: "SE 17th Street, Fort Lauderdale", zoom: 14 },
     },
     {
       slug: "fort-lauderdale-beach-hotels",

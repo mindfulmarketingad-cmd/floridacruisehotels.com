@@ -494,6 +494,7 @@ const port: Port = {
       hotelIntro:
         "All of these are in Cape Canaveral proper. Beach hotels farther south are listed on the Cocoa Beach page.",
       showMap: true,
+      map: { lat: 28.3985, lng: -80.6135, label: "Cape Canaveral hotel strip", zoom: 14 },
     },
     {
       slug: "cocoa-beach-hotels",

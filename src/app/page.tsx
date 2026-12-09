@@ -51,7 +51,6 @@ export default function HomePage() {
       addressRegion: "GA",
       addressCountry: "US",
     },
-    founder: { "@type": "Person", name: PUBLISHER.name },
   };
   const website = {
     "@context": "https://schema.org",

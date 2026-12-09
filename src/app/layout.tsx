@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   description:
     "Hotel guides for the night before a Florida cruise, covering every major cruise port in the state.",
   applicationName: SITE_NAME,
-  authors: [{ name: "David F.", url: SITE_URL }],
+  authors: [{ name: "Florida Cruise Hotels Editorial Team", url: SITE_URL }],
   robots: { index: true, follow: true },
   icons: {
     icon: [

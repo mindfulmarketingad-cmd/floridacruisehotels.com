@@ -11,7 +11,7 @@ const crumbs = [
 export const metadata = pageMetadata({
   title: "About Florida Cruise Hotels",
   description:
-    "Florida Cruise Hotels is published by David F. in Alpharetta, Georgia. How the port guides are researched and how the site is funded.",
+    "Florida Cruise Hotels is published by the Florida Cruise Hotels Editorial Team in Alpharetta, Georgia. How the port guides are researched and how the site is funded.",
   path: "/about",
 });
 

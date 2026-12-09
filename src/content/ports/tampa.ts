@@ -339,6 +339,7 @@ const port: Port = {
       hotelTitle: "Waterfront hotels",
       hotelIntro: "The short list for a Tampa embarkation.",
       showMap: true,
+      map: { lat: 27.9412, lng: -82.4525, label: "Channelside and Water Street, Tampa", zoom: 14 },
     },
     {
       slug: "hotels-near-tampa-airport",

@@ -47,8 +47,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     image: absoluteUrl(photo.src),
     mainEntityOfPage: absoluteUrl(`/blog/${post.slug}`),
     author: {
-      "@type": "Person",
+      "@type": "Organization",
       name: PUBLISHER.name,
+      url: SITE_URL,
       address: {
         "@type": "PostalAddress",
         addressLocality: PUBLISHER.locality,

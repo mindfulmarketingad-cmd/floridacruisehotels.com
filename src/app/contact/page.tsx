@@ -11,7 +11,7 @@ const crumbs = [
 export const metadata = pageMetadata({
   title: "Contact Florida Cruise Hotels",
   description:
-    "Contact David F. at Florida Cruise Hotels in Alpharetta, Georgia, for corrections, terminal updates, and partnership notes.",
+    "Contact the Florida Cruise Hotels Editorial Team in Alpharetta, Georgia, for corrections, terminal updates, and partnership notes.",
   path: "/contact",
 });
 

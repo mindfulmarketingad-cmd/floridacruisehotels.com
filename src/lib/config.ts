@@ -9,7 +9,7 @@ export const SITE_NAME = "Florida Cruise Hotels";
 export const SITE_TAGLINE = "Hotels for the night before your Florida cruise";
 
 export const PUBLISHER = {
-  name: "David F.",
+  name: "Florida Cruise Hotels Editorial Team",
   locality: "Alpharetta",
   region: "Georgia",
   email: "contact@floridacruisehotels.com",

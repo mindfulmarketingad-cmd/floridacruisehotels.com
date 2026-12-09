@@ -91,14 +91,14 @@ const staticPages: RouteEntry[] = [
     path: "/about",
     title: "About Florida Cruise Hotels",
     description:
-      "Florida Cruise Hotels is published by David F. in Alpharetta, Georgia. How the port guides are researched and how the site is funded.",
+      "Florida Cruise Hotels is published by the Florida Cruise Hotels Editorial Team in Alpharetta, Georgia. How the port guides are researched and how the site is funded.",
     kind: "page",
   },
   {
     path: "/contact",
     title: "Contact Florida Cruise Hotels",
     description:
-      "Contact David F. at Florida Cruise Hotels in Alpharetta, Georgia, for corrections, terminal updates, and partnership notes.",
+      "Contact the Florida Cruise Hotels Editorial Team in Alpharetta, Georgia, for corrections, terminal updates, and partnership notes.",
     kind: "page",
   },
   {
