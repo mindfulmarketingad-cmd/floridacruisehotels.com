@@ -1,4 +1,8 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useEffect, useRef } from "react";
 import { ports, portPath } from "@/content";
 import { Logo } from "@/components/Logo";
 
@@ -38,8 +42,46 @@ function NavLinks() {
 }
 
 export function Header() {
+  const pathname = usePathname();
+  const headerRef = useRef<HTMLElement>(null);
+
+  const closeMenus = () => {
+    headerRef.current
+      ?.querySelectorAll<HTMLDetailsElement>("details[open]")
+      .forEach((details) => {
+        details.open = false;
+      });
+  };
+
+  // Close the mobile menu and the Ports dropdown whenever the route changes.
+  useEffect(() => {
+    closeMenus();
+  }, [pathname]);
+
+  // Close on any link click inside the header (covers clicking the current page's link).
+  const handleClick = (event: React.MouseEvent<HTMLElement>) => {
+    const target = event.target as HTMLElement;
+    if (target.closest("a")) closeMenus();
+  };
+
+  // Close open menus when clicking outside the header or pressing Escape.
+  useEffect(() => {
+    const onPointerDown = (event: PointerEvent) => {
+      if (headerRef.current && !headerRef.current.contains(event.target as Node)) closeMenus();
+    };
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") closeMenus();
+    };
+    document.addEventListener("pointerdown", onPointerDown);
+    document.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("pointerdown", onPointerDown);
+      document.removeEventListener("keydown", onKeyDown);
+    };
+  }, []);
+
   return (
-    <header className="site-header">
+    <header className="site-header" ref={headerRef} onClick={handleClick}>
       <a className="skip" href="#content">
         Skip to content
       </a>

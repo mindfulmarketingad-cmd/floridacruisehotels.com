@@ -14,6 +14,7 @@ export function BlogCard({ post }: { post: BlogPost }) {
           </small>
           <strong>{post.h1}</strong>
           <span>{post.excerpt}</span>
+          <span className="read-more">Read more</span>
         </span>
       </Link>
     </li>

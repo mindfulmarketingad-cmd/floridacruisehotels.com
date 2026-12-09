@@ -35,7 +35,7 @@ export function HotelGrid({
                 href={stay22HotelLink(hotel, campaign)}
                 rel="sponsored noopener noreferrer"
               >
-                Check rates for {hotel.name}
+                Get Discounted Rates
               </a>
             </article>
           </li>

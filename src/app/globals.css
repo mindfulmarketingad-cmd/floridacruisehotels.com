@@ -408,3 +408,44 @@ h1, h2, h3, p { overflow-wrap: anywhere; }
   outline: 3px solid var(--sea);
   outline-offset: 2px;
 }
+
+/* Link cards (guides, cruise lines, homepage "From the blog and guides"):
+   the card is an <a>, so it must be a flex column block, not an inline box. */
+.guide-grid {
+  grid-template-columns: 1fr;
+}
+@media (min-width: 640px) {
+  .guide-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1000px) {
+  .guide-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.guide-grid > li { display: flex; min-width: 0; }
+.guide-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  flex: 1 1 auto;
+  min-width: 0;
+  width: 100%;
+  color: inherit;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.guide-card strong { font-family: var(--serif); font-size: 1.2rem; line-height: 1.25; color: var(--navy); }
+.guide-card span { color: var(--muted); font-size: 0.98rem; }
+.guide-card:hover { border-color: var(--sea); }
+.guide-card:hover strong { text-decoration: underline; }
+
+/* Blog hub cards */
+.blog-grid {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 1.1rem;
+}
+.blog-grid > li { display: flex; min-width: 0; list-style: none; }
+.blog-grid .blog-card { flex: 1 1 auto; width: 100%; }
+.blog-grid .card-photo img { aspect-ratio: 16 / 10; object-fit: cover; }
+.read-more { margin-top: auto; padding-top: 0.4rem; font-weight: 700; color: var(--coral); }

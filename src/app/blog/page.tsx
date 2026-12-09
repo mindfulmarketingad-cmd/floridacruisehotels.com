@@ -58,6 +58,7 @@ export default function BlogIndexPage() {
                     <small>Guide</small>
                     <strong>{guide.h1}</strong>
                     <span>{guide.description}</span>
+                    <span className="read-more">Read more</span>
                   </span>
                 </Link>
               </li>
