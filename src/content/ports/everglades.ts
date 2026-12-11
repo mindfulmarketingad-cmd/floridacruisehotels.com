@@ -27,13 +27,13 @@ const port: Port = {
       name: "North terminals, including Terminals 2 and 4",
       address: "SE 17th Street entrance, Fort Lauderdale",
       notes:
-        "Just inside the SE 17th Street Causeway entrance, beside the convention center. Terminal 4 has been used for Disney sailings. Confirm the number on your documents.",
+        "Just inside the SE 17th Street Causeway entrance, beside the convention center. Princess calls Terminal 2 its preferred terminal, and Terminal 4 has been used for Disney sailings. The Heron Parking Garage serves both. Confirm the number on your documents.",
     },
     {
       name: "South terminals, including 18, 19, 21, 25, 26, and 29",
       address: "Eisenhower Boulevard and Eller Drive",
       notes:
-        "A separate group farther south, closer to the airport side of the port. Not a walk from the 17th Street hotels. Celebrity, Princess, Holland America, Royal Caribbean, and others use this complex depending on the ship.",
+        "A separate group farther south, closer to the airport side of the port. Not a walk from the 17th Street hotels. Celebrity, Holland America, Royal Caribbean, and others use this complex depending on the ship. The Palm Parking Garage serves Terminals 19, 21, 25, 26, and 29.",
     },
   ],
   hotels: [
@@ -297,6 +297,7 @@ const port: Port = {
           links: [
             { href: "/port-everglades/cruise-parking", label: "Port parking compared" },
             { href: "/guides/park-and-cruise-explained", label: "How the package should read" },
+            { href: "/port-everglades/cruise-and-snooze-hotels", label: "Cruise and snooze packages" },
           ],
         },
       ],
@@ -304,6 +305,82 @@ const port: Port = {
       hotelTitle: "17th Street hotels to ask about park-and-cruise",
       hotelIntro: "Confirm the park-and-cruise rate, the days included, and which terminals the ride serves.",
       showMap: true,
+    },
+    {
+      slug: "cruise-and-snooze-hotels",
+      nav: "Cruise and snooze",
+      title: "Port Everglades cruise and snooze hotels",
+      description:
+        "What a cruise and snooze package at Port Everglades should include, how it compares with the port's $25-a-day garages, and which hotels to ask.",
+      h1: "Cruise and snooze hotels at Port Everglades",
+      kicker: "One night, one car, one ride to the ship",
+      updated: "2026-12-11",
+      intro: [
+        "Cruise and snooze is a nickname for a hotel package sold to people who drive to the port: you sleep at the hotel the night before you sail, leave the car in its lot while you cruise, and ride to the terminal in the morning. Hotels also call it stay, park, and cruise, sleep and cruise, or park-and-cruise. The name changes. What you are buying does not.",
+        "At Port Everglades it makes the most sense on SE 17th Street, where the hotels sit beside the north entrance to the port. Your package is only as good as its fine print: how many nights of parking it includes, whether the ride goes to your terminal, and what happens if the ship is late getting back.",
+      ],
+      sections: [
+        {
+          heading: "Check it against port parking",
+          paragraphs: [
+            "The fair comparison is a one-night room plus the port's own garage. In December 2026 Port Everglades listed a $25 daily maximum for cruise parking in its garages and lots, with no reservations or prepayment. A package is worth it when it costs less than that room plus the port parking for every day of your cruise, or when you value the hotel ride enough to pay a little more.",
+            "Port parking also puts the car next to the ship on the day you return. With a hotel package you need the shuttle or a rideshare back to 17th Street before you can drive home.",
+          ],
+          links: [
+            { href: "/guides/florida-cruise-port-parking-costs", label: "Parking costs at every Florida port" },
+            { href: "/port-everglades/cruise-parking", label: "Port Everglades parking" },
+          ],
+        },
+        {
+          heading: "Match the hotel to your terminal",
+          paragraphs: [
+            "Port Everglades has two groups of cruise terminals. Terminals 2 and 4 are at the north end, through the SE 17th Street entrance, and the Heron Parking Garage serves them. Terminals 18, 19, 21, 25, 26, and 29 are on the south side along Eller Drive, and the Palm Parking Garage serves most of them. A 17th Street hotel is a short ride to either group, but a shuttle that only runs to the north entrance does not help a ship at Terminal 26.",
+            "Princess calls Terminal 2 its preferred terminal. Holland America lists Terminals 19, 21, and 26. Other lines move between terminals by ship and by day, so read the number on your boarding documents before you book the package.",
+          ],
+          links: [
+            { href: "/cruise-lines/princess", label: "Princess port details" },
+            { href: "/cruise-lines/holland-america", label: "Holland America port details" },
+            { href: "/port-everglades/cruise-lines-and-terminals", label: "Lines and terminals" },
+          ],
+        },
+        {
+          heading: "Questions to ask before you book",
+          paragraphs: [
+            "Ask the hotel these questions and keep the answers in writing. A package that cannot answer them is a room with a parking fee attached.",
+          ],
+          bullets: [
+            "How many nights of parking does the price include, and what does each extra night cost?",
+            "Does parking cover the day you come back, even if the ship is late?",
+            "Is there a height limit for vans, trucks, or roof boxes?",
+            "Does the shuttle go to your terminal number, at what times, and is it free?",
+            "How do you get back to the hotel on return day: shuttle pickup, or a rideshare on your own?",
+            "Are taxes and resort fees included in the quoted rate?",
+          ],
+        },
+      ],
+      hotelTags: ["park"],
+      hotelTitle: "17th Street hotels to ask about cruise and snooze",
+      hotelIntro:
+        "These hotels are on or near SE 17th Street, the shortest drive to the port. Confirm the package terms, the parking nights, and which terminals the ride serves.",
+      showMap: true,
+      faqs: [
+        {
+          q: "What does cruise and snooze mean?",
+          a: "It is a hotel package for cruise passengers who drive: one night at the hotel, parking for the length of the cruise, and usually a ride to the port. Hotels also sell it as stay, park, and cruise or park-and-cruise.",
+        },
+        {
+          q: "Is cruise and snooze cheaper than parking at Port Everglades?",
+          a: "Sometimes. The port listed a $25 daily maximum for cruise parking in December 2026. Add that up for every day of your cruise, add a one-night room, and compare the total with the package price for the same dates.",
+        },
+        {
+          q: "Which hotels are closest to the Port Everglades terminals?",
+          a: "The hotels on SE 17th Street, such as the Hilton Fort Lauderdale Marina and the Embassy Suites, are the closest well-known group. They sit beside the north entrance used for Terminals 2 and 4.",
+        },
+        {
+          q: "Can I reserve parking at Port Everglades instead?",
+          a: "No. In December 2026 the port said it does not take reservations or prepayment for parking.",
+        },
+      ],
     },
     {
       slug: "hotels-with-cruise-shuttle",
@@ -557,6 +634,7 @@ const port: Port = {
           links: [
             { href: "/port-everglades/park-and-cruise-hotels", label: "Hotel packages" },
             { href: "/guides/cruise-parking-vs-hotel-parking", label: "Compare the two contracts" },
+            { href: "/guides/florida-cruise-port-parking-costs", label: "Parking costs at every Florida port" },
           ],
         },
       ],

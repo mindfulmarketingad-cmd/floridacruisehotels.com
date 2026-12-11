@@ -28,6 +28,8 @@ export type Section = {
   heading: string;
   paragraphs: string[];
   bullets?: string[];
+  /** Optional data table, rendered after the paragraphs. */
+  table?: { caption: string; headers: string[]; rows: string[][] };
   links?: { href: string; label: string }[];
 };
 
@@ -53,6 +55,8 @@ export type ClusterPage = {
   map?: { lat: number; lng: number; label: string; zoom?: number };
   faqs?: Faq[];
   viator?: ViatorPick[];
+  /** ISO date (YYYY-MM-DD) of the last substantive edit. Drives the visible date, Article schema and sitemap lastmod. */
+  updated?: string;
 };
 
 export type Terminal = {
@@ -97,6 +101,8 @@ export type Guide = {
   intro: string[];
   sections: Section[];
   faqs?: Faq[];
+  /** ISO date (YYYY-MM-DD) of the last substantive edit. */
+  updated?: string;
 };
 
 export type LinePortDetails = {
@@ -142,4 +148,6 @@ export type CruiseLine = {
   /** Optional port-by-port departure details (terminal, airport, parking, transfers, hotels). */
   portDetails?: LinePortDetails[];
   cta?: { href: string; label: string }[];
+  /** ISO date (YYYY-MM-DD) of the last substantive edit. */
+  updated?: string;
 };

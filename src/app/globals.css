@@ -476,3 +476,11 @@ h1, h2, h3, p { overflow-wrap: anywhere; }
 @media (max-width: 700px) {
   .transfer-facts { grid-template-columns: 1fr; }
 }
+
+/* Comparison tables in guides */
+.table-wrap { overflow-x: auto; margin: 1rem 0 1.25rem; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+.data-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; min-width: 560px; }
+.data-table caption { text-align: left; padding: 0.75rem 0.9rem 0.25rem; color: var(--muted); font-size: 0.9rem; }
+.data-table th, .data-table td { text-align: left; vertical-align: top; padding: 0.6rem 0.9rem; border-top: 1px solid var(--line); }
+.data-table thead th { font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--gold); border-top: 0; }
+.data-table tbody th { color: var(--navy); font-weight: 600; }

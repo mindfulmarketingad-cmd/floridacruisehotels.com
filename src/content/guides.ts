@@ -160,6 +160,7 @@ const guides: Guide[] = [
           { href: "/port-tampa-bay/cruise-parking", label: "Tampa parking" },
           { href: "/jaxport/cruise-parking", label: "JAXPORT parking" },
           { href: "/portmiami/cruise-parking", label: "PortMiami parking" },
+          { href: "/guides/florida-cruise-port-parking-costs", label: "Every port's daily rate compared" },
         ],
       },
       {
@@ -177,6 +178,106 @@ const guides: Guide[] = [
       {
         q: "Can I do both a hotel night and port parking?",
         a: "Yes. Sleep at the hotel, drive to the terminal garage in the morning, and cruise. That is often cleaner than a vague park-and-cruise package.",
+      },
+    ],
+  },
+  {
+    slug: "florida-cruise-port-parking-costs",
+    nav: "Port parking costs",
+    title: "Florida Cruise Port Parking Costs Compared (December 2026)",
+    description:
+      "Daily cruise parking rates at six Florida ports, from JAXPORT's $17 to PortMiami's $35, with oversized rates, payment rules, and five-day totals.",
+    h1: "Florida cruise port parking costs compared: $17 to $35 a day",
+    kicker: "Parking data, December 2026",
+    updated: "2026-12-11",
+    intro: [
+      "We read the official cruise parking page of every Florida homeport on December 11, 2026 and put the rates side by side. Port-run parking at the six ports ranges from $17 a day at JAXPORT to $35 a day in two PortMiami garages, so the same five-day cruise can cost $85 or about $175 to park, depending on where you sail.",
+      "Key findings: JAXPORT is the cheapest posted rate at $17 a day with tax included. Port Canaveral and the Port of Palm Beach both charge $20 a day. Port Everglades caps the day at $25. PortMiami charges $28 in most garages and $35 in Garages AA and B. Port Tampa Bay does not print a daily rate on its parking page and sells passes online by sailing. Four of the six ports take no reservations, and three say they take no cash.",
+    ],
+    sections: [
+      {
+        heading: "Daily cruise parking at Florida ports",
+        paragraphs: [
+          "These are the rates for parking run by each port, not private lots or hotel packages. The table lists the cheapest port first.",
+        ],
+        table: {
+          caption: "Official cruise parking rates, read December 11, 2026",
+          headers: ["Port", "Daily rate", "Oversized vehicles", "Payment", "Reservations"],
+          rows: [
+            ["JAXPORT (Jacksonville)", "$17 a day, tax included", "$34 a day for RVs that take two spaces", "Credit card only, no cash", "Not taken; the port says the lot does not sell out"],
+            ["Port Canaveral", "$20 a day plus tax; arrival and departure days both count", "Same $20 rate; RV and bus spaces available", "Major credit cards, no cash", "Not taken"],
+            ["Port of Palm Beach", "$20 a day self-parking; $25 a day VIP, first come", "Daily rate for each space the vehicle uses", "Major credit cards, no cash", "Prepaid parking not available"],
+            ["Port Everglades (Fort Lauderdale)", "$25 daily maximum; hourly rates under 12 hours", "$35 per 24 hours", "Not listed on the parking page", "Not taken, no prepayment"],
+            ["PortMiami", "$28 a day in Garages C, D, G and Lot E; $35 in Garages AA and B", "$50 a night in Garage AA; $28 a space in Lot E", "Cash, major credit cards, U.S. traveler's checks; no debit cards", "Not stated; Garage A rates are on a separate Royal Caribbean parking site"],
+            ["Port Tampa Bay", "Not printed on the port's parking page", "Offered; rate not printed", "Prepaid online", "Passes sold online by cruise line"],
+          ],
+        },
+        links: [
+          { href: "/jaxport/cruise-parking", label: "JAXPORT parking" },
+          { href: "/port-canaveral/cruise-parking", label: "Port Canaveral parking" },
+          { href: "/port-of-palm-beach/cruise-parking", label: "Port of Palm Beach parking" },
+          { href: "/port-everglades/cruise-parking", label: "Port Everglades parking" },
+          { href: "/portmiami/cruise-parking", label: "PortMiami parking" },
+          { href: "/port-tampa-bay/cruise-parking", label: "Port Tampa Bay parking" },
+        ],
+      },
+      {
+        heading: "What a five-day cruise costs to park",
+        paragraphs: [
+          "Three ports publish totals or say how they count days. JAXPORT lists $85 for a five-day cruise, tax included. The Port of Palm Beach lists $100, or $125 for VIP parking. Port Canaveral counts both the day you arrive and the day you return, so five days comes to $100 plus tax.",
+          "Port Everglades and PortMiami post a daily rate instead. If your car is billed for five days, that is $125 at Port Everglades, $140 in PortMiami's C, D, and G garages, and $175 in Garages AA and B. Count the days your car is actually parked before you compare.",
+        ],
+        bullets: [
+          "JAXPORT: $85, tax included (published)",
+          "Port Canaveral: $100 plus tax (5 days at $20)",
+          "Port of Palm Beach: $100 self-parking, $125 VIP (published)",
+          "Port Everglades: $125 if billed for 5 days at the $25 maximum",
+          "PortMiami: $140 to $175 if billed for 5 days",
+        ],
+      },
+      {
+        heading: "When a hotel package beats the port garage",
+        paragraphs: [
+          "A hotel park-and-cruise or cruise and snooze package includes a night's sleep, so compare it with a one-night room plus the port rate for every day of your cruise. The gap is largest in Miami, where port parking is the most expensive, and smallest in Jacksonville. Port parking still wins on return day, because the car is waiting beside the terminal.",
+        ],
+        links: [
+          { href: "/guides/cruise-parking-vs-hotel-parking", label: "Port parking versus hotel parking" },
+          { href: "/guides/park-and-cruise-explained", label: "Park-and-cruise, explained" },
+          { href: "/port-everglades/cruise-and-snooze-hotels", label: "Cruise and snooze at Port Everglades" },
+        ],
+      },
+      {
+        heading: "Sources and method",
+        paragraphs: [
+          "Every rate comes from the port's own cruise parking page, read on December 11, 2026. We did not include private off-site lots, valet upgrades, or hotel packages. Key West is left out because ships call there for the day and it has no cruise parking garage. Ports change rates without much notice, so check the port's page for your dates before you drive.",
+          "Writers and cruise groups are welcome to cite this table. Please link to this page so readers can see the current version.",
+        ],
+        links: [
+          { href: "https://www.jaxport.com/cruise/parking/", label: "JAXPORT parking and directions" },
+          { href: "https://www.portcanaveral.com/Cruise/directions-parking", label: "Port Canaveral directions and parking" },
+          { href: "https://portofpalmbeach.com/217/Parking-Information", label: "Port of Palm Beach parking information" },
+          { href: "https://porteverglades.net/cruise/parking", label: "Port Everglades cruise parking" },
+          { href: "https://www.miamidade.gov/portmiami/parking-information.asp", label: "Parking at PortMiami" },
+          { href: "https://www.porttb.com/parking", label: "Port Tampa Bay cruise parking" },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Which Florida cruise port has the cheapest parking?",
+        a: "JAXPORT in Jacksonville, at $17 a day with tax included, according to its parking page on December 11, 2026.",
+      },
+      {
+        q: "Which Florida cruise port has the most expensive parking?",
+        a: "PortMiami. Most of its garages charge $28 a day, and Garages AA and B charge $35 a day.",
+      },
+      {
+        q: "Can I reserve cruise parking in Florida?",
+        a: "Only at Port Tampa Bay, which sells passes online by cruise line. Port Everglades, Port Canaveral, and JAXPORT say they take no reservations, and the Port of Palm Beach says prepaid parking is not available.",
+      },
+      {
+        q: "Do Florida cruise ports take cash for parking?",
+        a: "Not all of them. Port Canaveral, JAXPORT, and the Port of Palm Beach take credit cards only. PortMiami takes cash and credit cards but not debit cards.",
       },
     ],
   },

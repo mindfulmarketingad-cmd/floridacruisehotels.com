@@ -1,9 +1,9 @@
 import type { ReactNode } from "react";
-import Link from "next/link";
 import type { Faq, Section } from "@/content/types";
 import type { Photo } from "@/content/photos";
 import { SiteImage } from "@/components/SiteImage";
-import { breadcrumbJsonLd, faqJsonLd, type Crumb } from "@/lib/seo";
+import { articleJsonLd, breadcrumbJsonLd, faqJsonLd, formatDate, type Crumb } from "@/lib/seo";
+import { SectionLinks, SectionTable } from "@/components/SectionExtras";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FaqList } from "@/components/FaqList";
 import { JsonLd } from "@/components/JsonLd";
@@ -18,6 +18,9 @@ export function ArticleView({
   photo,
   actions,
   reviewed,
+  description,
+  path,
+  updated,
   children,
 }: {
   crumbs: Crumb[];
@@ -29,9 +32,18 @@ export function ArticleView({
   photo?: Photo;
   actions?: { href: string; label: string }[];
   reviewed?: string;
+  /** Meta description, used for Article schema. */
+  description?: string;
+  /** Canonical path, used for Article schema. */
+  path?: string;
+  /** ISO date of the last substantive edit. */
+  updated?: string;
   children?: ReactNode;
 }) {
   const data: Record<string, unknown>[] = [breadcrumbJsonLd(crumbs)];
+  if (description && path) {
+    data.push(articleJsonLd({ headline: title, description, path, updated, image: photo?.src }));
+  }
   if (faqs && faqs.length > 0) data.push(faqJsonLd(faqs));
   return (
     <>
@@ -64,6 +76,11 @@ export function ArticleView({
               ))}
             </p>
           ) : null}
+          {updated ? (
+            <p className="reviewed">
+              Updated <time dateTime={updated}>{formatDate(updated)}</time>
+            </p>
+          ) : null}
           {reviewed ? <p className="reviewed">{reviewed}</p> : null}
         </header>
         {sections.map((section) => (
@@ -79,15 +96,8 @@ export function ArticleView({
                 ))}
               </ul>
             ) : null}
-            {section.links ? (
-              <ul className="text-links">
-                {section.links.map((link) => (
-                  <li key={link.href}>
-                    <Link href={link.href}>{link.label}</Link>
-                  </li>
-                ))}
-              </ul>
-            ) : null}
+            {section.table ? <SectionTable table={section.table} /> : null}
+            {section.links ? <SectionLinks links={section.links} /> : null}
           </section>
         ))}
         {children}

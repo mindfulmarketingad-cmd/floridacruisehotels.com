@@ -46,6 +46,9 @@ export default async function CruiseLinePage({ params }: { params: Promise<{ slu
       sections={line.sections}
       faqs={line.faqs}
       actions={line.cta}
+      description={line.description}
+      path={linePath(line)}
+      updated={line.updated}
       reviewed={
         line.portDetails ? `Checked ${CONTENT_REVIEWED}. Confirm the terminal on your boarding documents.` : undefined
       }

@@ -2,7 +2,7 @@ import Link from "next/link";
 import { hotelsFor, portPath, ports } from "@/content";
 import type { ClusterPage, Port } from "@/content/types";
 import { CONTENT_REVIEWED } from "@/lib/config";
-import { absoluteUrl, breadcrumbJsonLd, faqJsonLd, type Crumb } from "@/lib/seo";
+import { absoluteUrl, articleJsonLd, breadcrumbJsonLd, faqJsonLd, formatDate, type Crumb } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FaqList } from "@/components/FaqList";
 import { HotelGrid } from "@/components/HotelGrid";
@@ -54,6 +54,17 @@ export function ClusterView({ port, page }: { port: Port; page: ClusterPage }) {
   const map = page.map ?? { lat: port.lat, lng: port.lng, label: port.mapLabel, zoom: 13 };
   const jsonLd: Record<string, unknown>[] = [breadcrumbJsonLd(crumbs)];
   if (page.faqs && page.faqs.length > 0) jsonLd.push(faqJsonLd(page.faqs));
+  if (page.slug) {
+    jsonLd.push(
+      articleJsonLd({
+        headline: page.h1,
+        description: page.description,
+        path,
+        updated: page.updated,
+        image: photo?.src,
+      }),
+    );
+  }
   if (!page.slug) {
     jsonLd.push({
       "@context": "https://schema.org",
@@ -110,6 +121,11 @@ export function ClusterView({ port, page }: { port: Port; page: ClusterPage }) {
               <dd>{port.cruiseLines.join(", ")}</dd>
             </div>
           </dl>
+          {page.updated ? (
+            <p className="reviewed">
+              Updated <time dateTime={page.updated}>{formatDate(page.updated)}</time>
+            </p>
+          ) : null}
           <p className="reviewed">Checked {CONTENT_REVIEWED}. Confirm details for your sailing.</p>
         </header>
         <PortSubnav port={port} current={page.slug} />

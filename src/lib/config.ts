@@ -18,6 +18,9 @@ export const PUBLISHER = {
 /** Reviewed against port-authority pages and hotel locations. */
 export const CONTENT_REVIEWED = "December 2026";
 
+/** Default last-modified date for pages without their own `updated` date. */
+export const SITE_LASTMOD = "2026-12-08";
+
 /**
  * Stay22 affiliate id (aid). Used by every map embed and every Allez hotel link.
  * https://dev.stay22.com/docs/maps/quick-start

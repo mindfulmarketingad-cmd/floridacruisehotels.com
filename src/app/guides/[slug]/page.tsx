@@ -38,6 +38,9 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       sections={guide.sections}
       faqs={guide.faqs}
       photo={photos[guideHero[guide.slug]]}
+      description={guide.description}
+      path={guidePath(guide)}
+      updated={guide.updated}
     />
   );
 }

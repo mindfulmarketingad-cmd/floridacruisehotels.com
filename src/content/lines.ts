@@ -160,25 +160,106 @@ const lines: CruiseLine[] = [
   {
     slug: "princess",
     name: "Princess Cruises",
-    title: "Princess Cruises hotels in Fort Lauderdale",
+    title: "Princess Cruises Fort Lauderdale Port Hotels and Parking",
     description:
-      "Princess sails from Port Everglades. Stay on 17th Street, at the airport, or on the beach depending on your terminal and your plans.",
-    h1: "Princess hotels at Port Everglades",
+      "Princess departure details for Fort Lauderdale: Terminal 2 address, Heron Garage parking, FLL taxi fares, and the 17th Street hotels closest to the ship.",
+    h1: "Princess Cruises port details and hotels in Fort Lauderdale",
     kicker: "Princess Cruises",
-    portSlugs: ["port-everglades"],
-    intro: [
-      "Princess homeports at Port Everglades in Fort Lauderdale. The hotel choice is the same geography every Everglades passenger faces. North terminals use the SE 17th Street entrance. South terminals use Eller Drive. FLL is next to the port, so an airport hotel is a short morning if you are only connecting. A beach hotel is a vacation night you should book a car for.",
-      "Do not book a Miami hotel for a Princess sailing out of Fort Lauderdale unless you enjoy an unnecessary I-95 morning. The ports are in different counties.",
+    portSlugs: ["port-everglades", "portmiami", "port-canaveral"],
+    updated: "2026-12-11",
+    cta: [
+      { href: "#fort-lauderdale", label: "Fort Lauderdale port details" },
+      { href: "#fort-lauderdale-hotels", label: "Compare Fort Lauderdale hotels" },
+      { href: "/port-everglades/cruise-and-snooze-hotels", label: "Cruise and snooze hotels" },
     ],
-    sections: [
+    intro: [
+      "Princess sails from three Florida ports: Fort Lauderdale's Port Everglades, PortMiami, and Port Canaveral. Fort Lauderdale is the one most Princess passengers use, and Princess calls Terminal 2 its preferred terminal there. Below are the terminal address, the closest airport, where to park, what the airport ride costs, and the hotels that fit a Terminal 2 morning.",
+      "Terminal 2 is at the north end of the port, reached through the SE 17th Street entrance, so the 17th Street hotels are the shortest ride. Princess says terminal assignments can change, so check the terminal on your boarding documents before you set the GPS. If your booking says Miami or Port Canaveral, use the port guides linked at the bottom of this page instead.",
+    ],
+    sections: [],
+    portDetails: [
       {
-        heading: "Where to stay",
-        paragraphs: ["The Everglades hub splits the decision by terminal, rate, and beach."],
-        links: [
-          { href: "/port-everglades", label: "Port Everglades guide" },
-          { href: "/port-everglades/park-and-cruise-hotels", label: "Park-and-cruise on 17th Street" },
-          { href: "/port-everglades/fort-lauderdale-beach-hotels", label: "Beach hotels" },
+        id: "fort-lauderdale",
+        portSlug: "port-everglades",
+        label: "Fort Lauderdale",
+        role: "Main Florida homeport",
+        terminalIntro:
+          "Princess most often uses Terminal 2 at Port Everglades, beside the Broward County Convention Center at the north end of the port. Its ships can be moved to another terminal, so read the number on your boarding pass the night before.",
+        terminals: [{ name: "Terminal 2", address: "1801 SE 20th Street, Fort Lauderdale, FL" }],
+        addressNote:
+          "Use this address for navigation. The port's main address, 1850 Eller Drive, is the south side of the port, not the Princess terminal.",
+        airport: {
+          code: "FLL",
+          name: "Fort Lauderdale-Hollywood International Airport",
+          address: "100 Terminal Drive, Fort Lauderdale, FL 33315",
+        },
+        parking: [
+          "Park in the port's Heron Parking Garage, which serves Terminals 2 and 4. An air-conditioned bridge on the garage's fifth floor leads straight into Terminal 2.",
+          "In December 2026 the port listed a $25 daily maximum for cruise parking and $35 per 24 hours for oversized vehicles. It does not take reservations or prepayment, and the garage clearance is 7 feet.",
         ],
+        parkingLink: { href: "/guides/florida-cruise-port-parking-costs", label: "Compare parking at every Florida port" },
+        luggage:
+          "Neither Princess nor the port lists luggage storage at the terminal. If you check out of your hotel early, ask the front desk to hold your bags until you leave for the ship.",
+        transfer: {
+          route: "FLL airport to Terminal 2",
+          distance: "About 2 miles, a short drive in normal traffic",
+          fare: "About $15 to $20 for a taxi, before tip",
+          options:
+            "Taxis wait at the airport curb, and Uber and Lyft pick up at FLL. Princess also sells an airport-to-ship transfer, where a representative meets you at FLL, even if you did not book your flight through Princess.",
+          note: "Fares are estimates from Princess and move with demand and traffic. Check the app or ask the driver before you go.",
+        },
+        otherTransport: [
+          "Broward County Transit buses stop at the Northport section of the port on SE 17th Street, the same end of the port as Terminal 2. The bus works best if you are traveling light.",
+          "Brightline trains connect Miami, Fort Lauderdale, and West Palm Beach. The Fort Lauderdale station is downtown, so you still need a short taxi or rideshare to the port.",
+          "Princess Cruise Plus Hotel packages bundle a hotel night with transfers between the airport, the hotel, and the pier.",
+        ],
+        hotelIds: [
+          "hilton-marina-fll",
+          "embassy-17th",
+          "hie-17th",
+          "hyatt-place-17th",
+          "esa-17th",
+          "renaissance-17th",
+          "pier-66",
+          "riverside-fll",
+        ],
+        hotelTitle: "Fort Lauderdale hotels for a Princess sailing",
+        hotelIntro:
+          "The 17th Street hotels are a few minutes from the Terminal 2 entrance. Pick the marina hotels for a nicer last night, or Las Olas if dinner matters more than the morning.",
+        map: {
+          lat: 26.0965,
+          lng: -80.1215,
+          label: "Port Everglades Terminal 2, Fort Lauderdale",
+          zoom: 14,
+        },
+        links: [
+          { href: "/port-everglades/cruise-and-snooze-hotels", label: "Cruise and snooze hotels" },
+          { href: "/port-everglades/hotels-on-17th-street", label: "17th Street hotels" },
+          { href: "/port-everglades/park-and-cruise-hotels", label: "Park-and-cruise hotels" },
+          { href: "/port-everglades/getting-to-the-port", label: "Getting to Port Everglades" },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Which Port Everglades terminal does Princess use?",
+        a: "Princess calls Terminal 2, at 1801 SE 20th Street, its preferred terminal in Fort Lauderdale. Assignments can change, so the terminal on your boarding documents is the one to follow.",
+      },
+      {
+        q: "Where do I park for a Princess cruise in Fort Lauderdale?",
+        a: "The Heron Parking Garage serves Terminals 2 and 4 and connects to Terminal 2 by a fifth-floor bridge. The port listed a $25 daily maximum in December 2026 and does not take reservations.",
+      },
+      {
+        q: "Are there park-and-cruise hotels for Princess sailings?",
+        a: "The hotels on SE 17th Street, a few minutes from the Terminal 2 entrance, are the ones to ask about a room-and-parking package. Get the number of parking days, the vehicle height limit, and the ride to Terminal 2 in writing before you book.",
+      },
+      {
+        q: "How far is FLL airport from the Princess terminal?",
+        a: "About 2 miles. Princess puts a typical taxi fare at $15 to $20, depending on traffic.",
+      },
+      {
+        q: "Does Princess sail from other Florida ports?",
+        a: "Yes. Princess also lists PortMiami and Port Canaveral as Florida departure ports. Check the port on your booking, because the hotels for each port are hours apart.",
       },
     ],
   },
@@ -216,6 +297,7 @@ const lines: CruiseLine[] = [
     h1: "Holland America cruise port details and hotels in Florida",
     kicker: "Holland America Line",
     portSlugs: ["port-everglades", "portmiami"],
+    updated: "2026-12-11",
     cta: [
       { href: "#fort-lauderdale", label: "Fort Lauderdale port details" },
       { href: "#fort-lauderdale-hotels", label: "Compare Fort Lauderdale hotels" },

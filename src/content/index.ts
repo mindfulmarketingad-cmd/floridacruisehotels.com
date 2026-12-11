@@ -42,6 +42,8 @@ export type RouteEntry = {
   title: string;
   description: string;
   kind: "home" | "page" | "port" | "guide" | "line" | "blog";
+  /** ISO date of the last substantive edit, used as the sitemap lastmod. */
+  updated?: string;
 };
 
 const staticPages: RouteEntry[] = [
@@ -133,6 +135,7 @@ function buildRoutes(): RouteEntry[] {
         title: page.title,
         description: page.description,
         kind: "port",
+        updated: page.updated,
       });
     }
   }
@@ -142,6 +145,7 @@ function buildRoutes(): RouteEntry[] {
       title: guide.title,
       description: guide.description,
       kind: "guide",
+      updated: guide.updated,
     });
   }
   for (const line of allLines) {
@@ -150,6 +154,7 @@ function buildRoutes(): RouteEntry[] {
       title: line.title,
       description: line.description,
       kind: "line",
+      updated: line.updated,
     });
   }
   for (const post of posts) {
@@ -158,6 +163,7 @@ function buildRoutes(): RouteEntry[] {
       title: post.title,
       description: post.description,
       kind: "blog",
+      updated: post.date,
     });
   }
   for (const category of blogCategories) {
