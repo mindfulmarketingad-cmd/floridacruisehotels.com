@@ -449,3 +449,30 @@ h1, h2, h3, p { overflow-wrap: anywhere; }
 .blog-grid .blog-card { flex: 1 1 auto; width: 100%; }
 .blog-grid .card-photo img { aspect-ratio: 16 / 10; object-fit: cover; }
 .read-more { margin-top: auto; padding-top: 0.4rem; font-weight: 700; color: var(--coral); }
+
+/* Cruise-line port details (terminal, airport, parking, transfer, hotels). */
+.hero-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1.1rem 0 0.4rem; }
+.button-ghost { background: var(--card); color: var(--navy); border: 1px solid var(--navy); }
+.button-ghost:hover { background: var(--foam); color: var(--navy); }
+.port-details { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); scroll-margin-top: 1rem; }
+.port-details .hotel-block { scroll-margin-top: 1rem; }
+.detail-panel { margin-top: 1.5rem; }
+.detail-panel > p { max-width: var(--measure); }
+.detail-grid {
+  display: grid;
+  gap: 0.9rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+}
+.detail-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1rem 1rem 1.1rem;
+  box-shadow: var(--shadow);
+}
+.detail-card p { margin: 0.35rem 0; }
+.detail-label { font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+.plain-list { list-style: none; padding: 0; margin: 0.35rem 0; display: grid; gap: 0.55rem; }
+@media (max-width: 700px) {
+  .transfer-facts { grid-template-columns: 1fr; }
+}

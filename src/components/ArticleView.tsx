@@ -16,6 +16,8 @@ export function ArticleView({
   sections,
   faqs,
   photo,
+  actions,
+  reviewed,
   children,
 }: {
   crumbs: Crumb[];
@@ -25,6 +27,8 @@ export function ArticleView({
   sections: Section[];
   faqs?: Faq[];
   photo?: Photo;
+  actions?: { href: string; label: string }[];
+  reviewed?: string;
   children?: ReactNode;
 }) {
   const data: Record<string, unknown>[] = [breadcrumbJsonLd(crumbs)];
@@ -47,6 +51,20 @@ export function ArticleView({
               {paragraph}
             </p>
           ))}
+          {actions && actions.length > 0 ? (
+            <p className="hero-actions">
+              {actions.map((action, index) => (
+                <a
+                  key={action.href}
+                  href={action.href}
+                  className={index === 0 ? "button" : "button button-ghost"}
+                >
+                  {action.label}
+                </a>
+              ))}
+            </p>
+          ) : null}
+          {reviewed ? <p className="reviewed">{reviewed}</p> : null}
         </header>
         {sections.map((section) => (
           <section key={section.heading} className="prose-section">

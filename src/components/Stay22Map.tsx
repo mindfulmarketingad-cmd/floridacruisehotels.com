@@ -7,18 +7,22 @@ export function Stay22Map({
   label,
   campaign,
   zoom,
+  headingId = "stay22-heading",
+  title = "Hotels on the map",
 }: {
   lat: number;
   lng: number;
   label: string;
   campaign: string;
   zoom?: number;
+  headingId?: string;
+  title?: string;
 }) {
   const src = stay22MapSrc({ lat, lng, campaign, address: label, zoom });
   return (
-    <section className="map-block" aria-labelledby="stay22-heading">
+    <section className="map-block" aria-labelledby={headingId}>
       <div className="section-head">
-        <h2 id="stay22-heading">Hotels on the map</h2>
+        <h2 id={headingId}>{title}</h2>
         <p>
           The map is centered on {label}. Pins are live Stay22 listings, so availability moves
           with the dates you choose inside the map.

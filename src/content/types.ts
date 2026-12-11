@@ -99,6 +99,35 @@ export type Guide = {
   faqs?: Faq[];
 };
 
+export type LinePortDetails = {
+  /** Anchor id on the page, e.g. "fort-lauderdale". */
+  id: string;
+  portSlug: string;
+  /** Short city label used in headings, e.g. "Fort Lauderdale". */
+  label: string;
+  role: string;
+  terminalIntro: string;
+  terminals: { name: string; address: string }[];
+  addressNote?: string;
+  airport: { code: string; name: string; address: string };
+  parking: string[];
+  parkingLink?: { href: string; label: string };
+  luggage: string;
+  transfer: {
+    route: string;
+    distance: string;
+    fare: string;
+    note: string;
+    options: string;
+  };
+  otherTransport: string[];
+  hotelIds: string[];
+  hotelTitle: string;
+  hotelIntro: string;
+  map: { lat: number; lng: number; label: string; zoom?: number };
+  links?: { href: string; label: string }[];
+};
+
 export type CruiseLine = {
   slug: string;
   name: string;
@@ -110,4 +139,7 @@ export type CruiseLine = {
   sections: Section[];
   faqs?: Faq[];
   portSlugs: string[];
+  /** Optional port-by-port departure details (terminal, airport, parking, transfers, hotels). */
+  portDetails?: LinePortDetails[];
+  cta?: { href: string; label: string }[];
 };

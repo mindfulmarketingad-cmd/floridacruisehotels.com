@@ -8,17 +8,21 @@ export function HotelGrid({
   title,
   intro,
   campaign,
+  headingId = "hotel-heading",
+  sectionId,
 }: {
   hotels: Hotel[];
   title: string;
   intro?: string;
   campaign: string;
+  headingId?: string;
+  sectionId?: string;
 }) {
   if (hotels.length === 0) return null;
   return (
-    <section className="hotel-block" aria-labelledby="hotel-heading">
+    <section className="hotel-block" id={sectionId} aria-labelledby={headingId}>
       <div className="section-head">
-        <h2 id="hotel-heading">{title}</h2>
+        <h2 id={headingId}>{title}</h2>
         {intro ? <p>{intro}</p> : null}
       </div>
       <Disclosure compact />

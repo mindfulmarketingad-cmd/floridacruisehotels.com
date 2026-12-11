@@ -4,6 +4,8 @@ import { ArticleView } from "@/components/ArticleView";
 import { allLines, getLine, getPort, linePath, portPath } from "@/content";
 import { pageMetadata } from "@/lib/seo";
 import { lineHero, photos } from "@/content/photos";
+import { LinePortDetails } from "@/components/LinePortDetails";
+import { CONTENT_REVIEWED } from "@/lib/config";
 
 export const dynamicParams = false;
 
@@ -43,7 +45,16 @@ export default async function CruiseLinePage({ params }: { params: Promise<{ slu
       intro={line.intro}
       sections={line.sections}
       faqs={line.faqs}
+      actions={line.cta}
+      reviewed={
+        line.portDetails ? `Checked ${CONTENT_REVIEWED}. Confirm the terminal on your boarding documents.` : undefined
+      }
     >
+      {line.portDetails?.map((details) => {
+        const port = getPort(details.portSlug);
+        if (!port) return null;
+        return <LinePortDetails key={details.id} details={details} port={port} lineSlug={line.slug} />;
+      })}
       <section className="place-list">
         <h2>Florida ports for {line.name}</h2>
         <ul>

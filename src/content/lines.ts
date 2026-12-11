@@ -210,24 +210,161 @@ const lines: CruiseLine[] = [
   {
     slug: "holland-america",
     name: "Holland America Line",
-    title: "Holland America hotels in Florida",
+    title: "Holland America Cruise Port Hotels in Florida",
     description:
-      "Holland America sailings from Florida are centered on Port Everglades. Match the hotel to the 17th Street gate or the south terminals.",
-    h1: "Holland America hotels at Port Everglades",
+      "Holland America departure details for Fort Lauderdale and Miami: terminal addresses, nearest airport, parking, taxi fares, and hotels that fit each terminal.",
+    h1: "Holland America cruise port details and hotels in Florida",
     kicker: "Holland America Line",
-    portSlugs: ["port-everglades"],
-    intro: [
-      "Holland America uses Port Everglades. Passengers should stay in Fort Lauderdale, not Miami, and they should know which terminal group the ship is in. The 17th Street hotels are the closest named cluster to the north gate. The south terminals on Eller Drive are a separate entrance, and FLL is beside that side of the port.",
-      "A quieter hotel and an unhurried dinner matter more than a scene. Riverside on Las Olas, the marina hotels on 17th Street, or a beach resort if you will use it, all work. Book the car to the terminal number the line gave you.",
+    portSlugs: ["port-everglades", "portmiami"],
+    cta: [
+      { href: "#fort-lauderdale", label: "Fort Lauderdale port details" },
+      { href: "#fort-lauderdale-hotels", label: "Compare Fort Lauderdale hotels" },
+      { href: "#miami", label: "Miami port details" },
     ],
-    sections: [
+    intro: [
+      "Most Holland America sailings from Florida leave from Port Everglades in Fort Lauderdale. The line also runs a smaller set of Caribbean cruises from PortMiami. Below are the terminal addresses, the closest airport, where to park, what the airport ride costs, and the hotels that make sense for each port.",
+      "In Fort Lauderdale, Holland America ships use the south terminals on Eller Drive, which are a separate entrance from the 17th Street side of the port and only a few minutes from FLL. Your boarding documents name the terminal, and signs inside the port show which ship is at which berth.",
+    ],
+    sections: [],
+    portDetails: [
       {
-        heading: "Fort Lauderdale, not a generic Florida pin",
-        paragraphs: ["The port hub has the terminal split, the parking choice, and the restaurants."],
+        id: "fort-lauderdale",
+        portSlug: "port-everglades",
+        label: "Fort Lauderdale",
+        role: "Main Florida homeport",
+        terminalIntro:
+          "Holland America lists three Port Everglades terminals for its ships, all in the south cluster off Eller Drive. Which one you get depends on the ship and the day, so check the number on your boarding pass before you set the GPS.",
+        terminals: [
+          { name: "Terminal 26", address: "2026 Eller Drive, Fort Lauderdale, FL 33316" },
+          { name: "Terminal 19", address: "2019 Eller Drive, Fort Lauderdale, FL 33316" },
+          { name: "Terminal 21", address: "2021 Eller Drive, Hollywood, FL 33316" },
+        ],
+        addressNote:
+          "These are drop-off addresses for navigation. Nothing is delivered by mail to the terminals.",
+        airport: {
+          code: "FLL",
+          name: "Fort Lauderdale-Hollywood International Airport",
+          address: "100 Terminal Drive, Fort Lauderdale, FL 33315",
+        },
+        parking: [
+          "Park inside the port at the Palm Parking Garage, which serves Terminals 19, 21, 25, 26, and 29. Follow the green palm-frond signs. Surface Lot A, near Terminals 19 and 26, is another option.",
+          "In December 2026 the port listed a $25 daily maximum for cruise parking. It does not take reservations or prepayment, and the garage clearance is 7 feet.",
+        ],
+        parkingLink: { href: "/port-everglades/cruise-parking", label: "Port parking vs. a park-and-cruise hotel" },
+        luggage: "The pier has no luggage storage. If you arrive early, ask your hotel to hold bags until you leave for the ship.",
+        transfer: {
+          route: "FLL airport to the Eller Drive terminals",
+          distance: "About 3 miles, roughly 10 minutes with normal traffic",
+          fare: "Around $20 for a taxi or rideshare, before tip",
+          options:
+            "Taxis wait at the airport curb, and Uber and Lyft pick up at FLL. On a busy Saturday the port roads back up, so leave extra time even though the distance is short.",
+          note: "Fares are estimates and move with demand and traffic. Check the app or ask the driver before you go.",
+        },
+        otherTransport: [
+          "Broward County Transit buses stop at the Northport side of the port on SE 17th Street, just north of the convention center. That stop is on the opposite end of the port from the Eller Drive terminals, so the bus works best if you are traveling light and have time to spare.",
+          "Some hotels on 17th Street and near the airport run a port shuttle. Ask whether it goes to the south terminals, because a shuttle to the 17th Street side is not the same stop.",
+        ],
+        hotelIds: [
+          "embassy-17th",
+          "hie-17th",
+          "esa-17th",
+          "hyatt-place-17th",
+          "hilton-marina-fll",
+          "pier-66",
+          "lago-mar",
+          "riverside-fll",
+        ],
+        hotelTitle: "Fort Lauderdale hotels for a Holland America sailing",
+        hotelIntro:
+          "The 17th Street hotels are the shortest ride to Eller Drive. Pick the marina or a Harbor Beach resort if you want a nicer last night, or Las Olas if dinner matters more than the morning.",
+        map: {
+          lat: 26.0905,
+          lng: -80.1225,
+          label: "Port Everglades south cruise terminals, Eller Drive, Fort Lauderdale",
+          zoom: 13,
+        },
         links: [
-          { href: "/port-everglades/hotels-near-the-terminals", label: "Hotels and terminals" },
+          { href: "/port-everglades/hotels-near-the-terminals", label: "Hotels near the terminals" },
+          { href: "/port-everglades/park-and-cruise-hotels", label: "Park-and-cruise hotels" },
+          { href: "/port-everglades/getting-to-the-port", label: "Getting to Port Everglades" },
           { href: "/port-everglades/restaurants", label: "Dinner near the port" },
         ],
+      },
+      {
+        id: "miami",
+        portSlug: "portmiami",
+        label: "Miami",
+        role: "Select Caribbean sailings",
+        terminalIntro:
+          "Holland America's Miami departures use the terminals on the north side of Dodge Island. Your documents say which one, and a downtown hotel puts you a short ride over the bridge.",
+        terminals: [
+          { name: "Terminal D", address: "1435 N. Cruise Boulevard, Miami, FL 33132" },
+          { name: "Terminal E", address: "1265 N. Cruise Boulevard, Miami, FL 33132" },
+        ],
+        addressNote: "Use these for navigation only. The terminals do not receive mail.",
+        airport: {
+          code: "MIA",
+          name: "Miami International Airport",
+          address: "2100 NW 42nd Avenue, Miami, FL 33142",
+        },
+        parking: [
+          "Terminal D has Garage D and a surface lot. Terminal E uses an open surface lot that also has spaces for oversized vans and RVs.",
+          "Miami-Dade listed $28 a day for overnight cruise parking in December 2026. The county takes cash and major credit cards but not debit cards.",
+        ],
+        parkingLink: { href: "/portmiami/cruise-parking", label: "PortMiami parking options" },
+        luggage: "There is no luggage storage at the pier, so plan on hotel bag storage if you have time to fill.",
+        transfer: {
+          route: "MIA airport to Terminals D and E",
+          distance: "About 10 miles, roughly 25 minutes without heavy traffic",
+          fare: "Usually from about $24 for a taxi or rideshare, before tip",
+          options:
+            "Taxis, Uber, and Lyft are easy to find at MIA. Leave more time at weekday rush hour and on Saturday mornings, when several big ships board at once.",
+          note: "Fares are estimates. Confirm before you ride.",
+        },
+        otherTransport: [],
+        hotelIds: [
+          "holiday-inn-pom",
+          "intercontinental-miami",
+          "hyatt-regency-miami",
+          "yve-miami",
+          "hilton-downtown-miami",
+          "epic-miami",
+        ],
+        hotelTitle: "Miami hotels for a Holland America sailing",
+        hotelIntro:
+          "Downtown hotels near Biscayne Boulevard are the shortest ride onto the island. Brickell is a few minutes farther and better for dinner.",
+        map: {
+          lat: 25.7751,
+          lng: -80.1687,
+          label: "PortMiami cruise terminals, Miami, Florida",
+          zoom: 13,
+        },
+        links: [
+          { href: "/portmiami/hotels-near-port-of-miami", label: "Hotels near PortMiami" },
+          { href: "/portmiami/getting-to-the-port", label: "Getting to PortMiami" },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Which Florida port does Holland America sail from?",
+        a: "Mostly Port Everglades in Fort Lauderdale. Holland America also runs some Caribbean cruises from PortMiami. Check your booking, because the hotels for the two ports are roughly 25 miles apart.",
+      },
+      {
+        q: "Which Port Everglades terminal does Holland America use?",
+        a: "Holland America lists Terminals 19, 21, and 26, all on Eller Drive in the south part of the port. The exact terminal is on your boarding documents and can change by ship.",
+      },
+      {
+        q: "Where do I park for a Holland America cruise in Fort Lauderdale?",
+        a: "The Palm Parking Garage inside the port serves the Eller Drive terminals. The port listed a $25 daily maximum in December 2026 and does not take reservations. Many 17th Street hotels also sell park-and-cruise packages.",
+      },
+      {
+        q: "How far is FLL airport from the Holland America terminals?",
+        a: "About 3 miles, or around 10 minutes by taxi or rideshare in normal traffic. Expect a fare of roughly $20 before tip.",
+      },
+      {
+        q: "Can I store luggage at the cruise terminal?",
+        a: "No. Neither Port Everglades nor PortMiami offers luggage storage at the pier. Ask your hotel to hold bags if you check out early.",
       },
     ],
   },
