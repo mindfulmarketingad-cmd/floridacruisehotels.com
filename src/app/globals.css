@@ -472,7 +472,7 @@ h1, h2, h3, p { overflow-wrap: anywhere; }
 }
 .detail-card p { margin: 0.35rem 0; }
 .detail-label { font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
-.plain-list { list-style: none; padding: 0; margin: 0.35rem 0; display: grid; gap: 0.55rem; }
+.plain-list, .article .plain-list { list-style: none; padding: 0; margin: 0.35rem 0; display: grid; gap: 0.55rem; }
 @media (max-width: 700px) {
   .transfer-facts { grid-template-columns: 1fr; }
 }
