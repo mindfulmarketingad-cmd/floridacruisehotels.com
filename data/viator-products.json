@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T02:15:05.460Z",
+  "fetchedAt": "2026-12-12T02:03:15.266Z",
   "ports": {
     "port-canaveral": [
       {
@@ -48,7 +48,7 @@
         },
         "rating": 5,
         "reviewCount": 3,
-        "priceFrom": 165.2,
+        "priceFrom": 163.53,
         "currency": "USD",
         "durationLabel": "45 min",
         "productUrl": "https://www.viator.com/tours/Cape-Canaveral/Orlando-Departure-Private-Transfers-from-Orlando-City-to-Orlando-Airport-MCO/d22936-85439P936?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -156,23 +156,6 @@
         "productUrl": "https://www.viator.com/tours/Orlando/Private-Port-Canaveral-Transfer-to-from-Orlando-or-Disney-Hotel/d663-371850P12?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
       },
       {
-        "productCode": "143313P15",
-        "title": "One Way Private Transfers from Orlando Airport to Port Canaveral",
-        "description": "Our launch crews are standing by to schedule you and your family’s journey to all Disney, Royal Caribbean, and Carnival Cruise Ships in Port Canaveral. We are not a shared shuttle service, we are a private, dedicated car service that operates on your schedules. Our US veteran-owned small business is ready to commit to ",
-        "image": {
-          "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/0e/ab/b0/cc.jpg",
-          "width": 720,
-          "height": 480,
-          "alt": ""
-        },
-        "rating": 4.836066,
-        "reviewCount": 61,
-        "priceFrom": 85,
-        "currency": "USD",
-        "durationLabel": "2 hours",
-        "productUrl": "https://www.viator.com/tours/Cape-Canaveral/Private-Full-Size-Van-7-to-14-pax-from-Port-Canaveral-to-MCO-Orlando-Airport/d22936-143313P15?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
-      },
-      {
         "productCode": "481356P1",
         "title": "Port Canaveral Cruise Transfers to/from Orlando MCO Airport",
         "description": "Plan your transportation by using our service as you travel to & from Orlando International Airport (MCO) or your Orlando Hotel to Port Canaveral all within unbeatable and reasonable prices. We maintain strong communication with travellers for the smoothest ride from each location Avoid uncertainty; book this service a",
@@ -205,6 +188,23 @@
         "currency": "USD",
         "durationLabel": "25 min to 1 hour",
         "productUrl": "https://www.viator.com/tours/Orlando/Port-Canaveral/d663-312662P4?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
+      },
+      {
+        "productCode": "22107P9",
+        "title": "Private 14-Passenger Van: Orlando to Port Canaveral",
+        "description": "Travel in comfort with private luxury transportation between Orlando International Airport (MCO), the MCO Airport hotel area, Port Canaveral, and the Cape Canaveral hotel area. Enjoy exclusive transportation in a spacious Mercedes-Benz Sprinter passenger van for up to 14 passengers, with a professional chauffeur and pl",
+        "image": {
+          "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/11/7e/2a/50.jpg",
+          "width": 720,
+          "height": 480,
+          "alt": "14 PASSENGERS LUXURY VAN BEST LUXURY TRANSPORTATION ORLANDO"
+        },
+        "rating": 5,
+        "reviewCount": 6,
+        "priceFrom": 255,
+        "currency": "USD",
+        "durationLabel": "1 hour",
+        "productUrl": "https://www.viator.com/tours/Cape-Canaveral/14-Passengers-Van-private-Transfer/d22936-22107P9?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
       }
     ],
     "portmiami": [
@@ -220,7 +220,7 @@
         },
         "rating": 5,
         "reviewCount": 1,
-        "priceFrom": 78.72,
+        "priceFrom": 77.93,
         "currency": "USD",
         "durationLabel": "40 min",
         "productUrl": "https://www.viator.com/tours/Miami/Privat-Transfer-from-Miami-Airport-MIA-to-Port-Everglades/d662-320728P2078?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -493,7 +493,7 @@
           "alt": ""
         },
         "rating": 5,
-        "reviewCount": 16,
+        "reviewCount": 18,
         "priceFrom": 319,
         "currency": "USD",
         "durationLabel": "1 hr 30 min",
@@ -632,7 +632,7 @@
         },
         "rating": 5,
         "reviewCount": 2,
-        "priceFrom": 77.61,
+        "priceFrom": 76.83,
         "currency": "USD",
         "durationLabel": "25 min",
         "productUrl": "https://www.viator.com/tours/Tampa/Tampa-Bay-Cruise-Port-to-Tampa-Airport-TPA-Departure-Private-Transfer/d666-128285P2249?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -649,7 +649,7 @@
         },
         "rating": 5,
         "reviewCount": 2,
-        "priceFrom": 37.7,
+        "priceFrom": 37.32,
         "currency": "USD",
         "durationLabel": "25 min",
         "productUrl": "https://www.viator.com/tours/Tampa/Transfer-Taxi-Venice-Airport-Marco-Polo-VCE-Abano-Terme/d666-128285P1?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -666,7 +666,7 @@
         },
         "rating": 5,
         "reviewCount": 2,
-        "priceFrom": 110.88,
+        "priceFrom": 109.75,
         "currency": "USD",
         "durationLabel": "50 min",
         "productUrl": "https://www.viator.com/tours/Tampa/Transfer-Taxi-Venice-Airport-Marco-Polo-Venice-piazzale-Roma-up-to-4-pers/d666-128285P100?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -855,7 +855,7 @@
         },
         "rating": 5,
         "reviewCount": 1,
-        "priceFrom": 147.46,
+        "priceFrom": 145.97,
         "currency": "USD",
         "durationLabel": "35 min",
         "productUrl": "https://www.viator.com/tours/Jacksonville/Jacksonville-to-Carnival-Cruise-Port-Jacksonville-Departure-Private-Transfer/d4373-128285P2468?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
