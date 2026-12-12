@@ -180,6 +180,7 @@ export const posts: BlogPost[] = [
         links: [
           { href: "/port-canaveral/getting-to-the-port", label: "Full driving notes" },
           { href: "/port-canaveral/hotels-near-orlando-airport", label: "When to sleep at MCO" },
+          { href: "/port-canaveral/airports-near-port-canaveral", label: "MCO, Melbourne, and Sanford compared" },
         ],
       },
       {

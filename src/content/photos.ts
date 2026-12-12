@@ -146,4 +146,5 @@ export const guideHero: Record<string, PhotoKey> = {
   "park-and-cruise-explained": "parking",
   "cruise-parking-vs-hotel-parking": "parking",
   "florida-cruise-port-parking-costs": "parking",
+  "florida-cruise-port-airport-distances": "airplane",
 };

@@ -12,8 +12,12 @@ import { Stay22Map } from "@/components/Stay22Map";
 import { ViatorList } from "@/components/ViatorList";
 import { ViatorProducts } from "@/components/ViatorProducts";
 import { SiteImage } from "@/components/SiteImage";
+import { SectionLinks, SectionTable } from "@/components/SectionExtras";
 import { photos, portHero, portInline, type PhotoKey } from "@/content/photos";
 import { productsForPage } from "@/lib/viator-catalog";
+
+/** Topic pages where readers need the exact terminal street address for a GPS or a driver. */
+const TERMINAL_LIST_PAGES = new Set(["", "cruise-lines-and-terminals", "getting-to-the-port", "cruise-parking"]);
 
 function PlaceList({
   title,
@@ -142,18 +146,11 @@ export function ClusterView({ port, page }: { port: Port; page: ClusterPage }) {
                 ))}
               </ul>
             ) : null}
-            {section.links ? (
-              <ul className="text-links">
-                {section.links.map((link) => (
-                  <li key={link.href}>
-                    <Link href={link.href}>{link.label}</Link>
-                  </li>
-                ))}
-              </ul>
-            ) : null}
+            {section.table ? <SectionTable table={section.table} /> : null}
+            {section.links ? <SectionLinks links={section.links} /> : null}
           </section>
         ))}
-        {(page.slug === "cruise-lines-and-terminals" || page.slug === "") && (
+        {TERMINAL_LIST_PAGES.has(page.slug) && port.terminals.length > 0 && (
           <section className="place-list">
             <h2>Terminal addresses</h2>
             <ul>

@@ -466,16 +466,62 @@ const port: Port = {
     {
       slug: "cape-canaveral-hotels",
       nav: "Cape Canaveral",
-      title: "Cape Canaveral hotels by the cruise port",
+      title: "Cape Canaveral Hotels Near the Cruise Port (2026)",
       description:
-        "Stay in Cape Canaveral the night before you sail: Astronaut Boulevard, West Central Boulevard, and Shorewood Drive, a few minutes from the gates.",
+        "Cape Canaveral hotels a few minutes from the Port Canaveral cruise terminals: which street fits your terminal, the airport drive, parking, and what to ask before you book.",
       h1: "Cape Canaveral hotels next to the cruise port",
       kicker: "The port's own town",
+      updated: "2026-12-12",
       intro: [
         "Cape Canaveral is the city the cruise terminals are in. It is not a big resort strip. It is a short row of hotels, seafood restaurants, and the port itself, with the Atlantic on one side and the Banana River on the other. For embarkation, that lack of scenery is the feature. You wake up near the ship.",
         "Astronaut Boulevard holds the Radisson Resort at the Port, the Residence Inn, the Homewood Suites, and Country Inn & Suites. West Central Boulevard holds SpringHill Suites and TownePlace Suites. Shorewood Drive, closer to the south terminals, holds Holiday Inn Express and Ron Jon Cape Caribe Resort. That is the whole decision set for a true port night.",
       ],
       sections: [
+        {
+          heading: "Match the hotel to your terminal",
+          paragraphs: [
+            "Port Canaveral has terminals on both sides of the harbor, and the port sends drivers to two different exits from State Road 528. Read the terminal number on your boarding documents before you pick a street.",
+            "If you sail from the north side, Astronaut Boulevard and West Central Boulevard are the natural fit. If you sail from the south side, Shorewood Drive is the closer group.",
+          ],
+          table: {
+            caption: "Port Canaveral cruise terminals. Addresses from the port's terminal map and exits from its directions page, read December 12, 2026",
+            headers: ["Terminal", "Address", "Exit from SR 528", "Closest hotel street"],
+            rows: [
+              ["Cruise Terminal 1", "9050 Discovery Road", "54B (south side)", "Shorewood Drive"],
+              ["Cruise Terminal 2", "180 Christopher Columbus Drive", "54B (south side)", "Shorewood Drive"],
+              ["Cruise Terminal 3", "220 Christopher Columbus Drive", "54B (south side)", "Shorewood Drive"],
+              ["Cruise Terminal 5", "9245 Charles Rowland Drive", "54A (north side)", "Astronaut Boulevard"],
+              ["Cruise Terminal 6", "9241 Charles Rowland Drive", "54A (north side)", "Astronaut Boulevard"],
+              ["Cruise Terminal 8", "9155 Charles Rowland Drive", "54A (north side)", "Astronaut Boulevard"],
+              ["Cruise Terminal 10", "9005 Charles Rowland Drive", "54A (north side)", "Astronaut Boulevard"],
+            ],
+          },
+          links: [
+            { href: "/port-canaveral/cruise-lines-and-terminals", label: "Which line uses which terminal" },
+            { href: "/port-canaveral/hotels-near-the-cruise-terminals", label: "Hotels closest to the terminals" },
+          ],
+        },
+        {
+          heading: "Getting here from the airport",
+          paragraphs: [
+            "Most guests fly into Orlando International, which the port puts about 45 minutes west by SR 528, a toll road. Orlando Melbourne International is closer, about 25 miles south. If you land in the afternoon or evening, driving to Cape Canaveral that night turns embarkation morning into a few minutes in the car.",
+          ],
+          links: [
+            { href: "/port-canaveral/airports-near-port-canaveral", label: "MCO, Melbourne, and Sanford compared" },
+            { href: "/port-canaveral/getting-to-the-port", label: "Driving notes" },
+          ],
+        },
+        {
+          heading: "Parking while you cruise",
+          paragraphs: [
+            "You have two choices. Park at the port, which listed $20 a day plus tax in December 2026 and counts both the day you arrive and the day you return. Or book a hotel park-and-cruise package, which keeps the car at the hotel and adds a ride to the terminal. Compare the package with one night's room plus the port rate for every day of your cruise.",
+          ],
+          links: [
+            { href: "/port-canaveral/park-and-cruise-hotels", label: "Park-and-cruise hotels" },
+            { href: "/port-canaveral/cruise-parking", label: "Port Canaveral parking" },
+            { href: "/guides/florida-cruise-port-parking-costs", label: "Parking costs at every Florida port" },
+          ],
+        },
         {
           heading: "What Cape Canaveral is like the night before",
           paragraphs: [
@@ -486,6 +532,17 @@ const port: Port = {
               href: "/port-canaveral/restaurants",
               label: "Where to eat without leaving the Cape",
             },
+            { href: "/port-canaveral/cocoa-beach-hotels", label: "Cocoa Beach hotels instead" },
+          ],
+        },
+        {
+          heading: "Questions to ask the hotel",
+          paragraphs: ["Get these answers in writing before you book a port night."],
+          bullets: [
+            "Does the hotel run a shuttle to your terminal number, at what times, and does it cost extra?",
+            "If you leave the car, how many nights of parking are included, and does it cover the day the ship returns?",
+            "Is there a height limit for vans, trucks, or roof boxes?",
+            "Are taxes and resort fees included in the quoted rate?",
           ],
         },
       ],
@@ -495,6 +552,24 @@ const port: Port = {
         "All of these are in Cape Canaveral proper. Beach hotels farther south are listed on the Cocoa Beach page.",
       showMap: true,
       map: { lat: 28.3985, lng: -80.6135, label: "Cape Canaveral hotel strip", zoom: 14 },
+      faqs: [
+        {
+          q: "What is the closest hotel area to the Port Canaveral cruise terminals?",
+          a: "Cape Canaveral itself. Astronaut Boulevard and West Central Boulevard are the closer streets for the north-side terminals, and Shorewood Drive is closer to the south-side terminals on Discovery Road and Christopher Columbus Drive.",
+        },
+        {
+          q: "Do Cape Canaveral hotels have a cruise shuttle?",
+          a: "Some do, often as part of a package. Ask which terminals the shuttle serves, the morning times, and whether it picks you up on return day before you book.",
+        },
+        {
+          q: "Is it better to stay in Cape Canaveral or Cocoa Beach before a cruise?",
+          a: "Cape Canaveral if the goal is a short, easy embarkation morning. Cocoa Beach if the beach is the point of the extra night and you do not mind a longer drive to the terminal.",
+        },
+        {
+          q: "How much is parking at Port Canaveral?",
+          a: "The port listed $20 a day plus tax in December 2026, and it counts both the day you arrive and the day you return. Check the port's parking page for your dates.",
+        },
+      ],
     },
     {
       slug: "cocoa-beach-hotels",
@@ -564,6 +639,10 @@ const port: Port = {
               label: "Full directions from MCO and Melbourne",
             },
             {
+              href: "/port-canaveral/airports-near-port-canaveral",
+              label: "All three nearby airports compared",
+            },
+            {
               href: "/port-canaveral/cape-canaveral-hotels",
               label: "Cape Canaveral hotels if you keep driving",
             },
@@ -586,6 +665,103 @@ const port: Port = {
           path: "/Cape-Canaveral-tours/Transfers-and-Ground-Transport/d22936-g15",
           detail:
             "Private transfers are the alternative to a rental car if everyone is flying into MCO and nobody needs a car at the pier.",
+        },
+      ],
+    },
+    {
+      slug: "airports-near-port-canaveral",
+      nav: "Nearby airports",
+      title: "Airports Near Port Canaveral: MCO, Melbourne, and Sanford",
+      description:
+        "Port Canaveral has no airport of its own. Compare the three airports the port gives directions from: Melbourne, about 25 miles; Orlando MCO, about 45 minutes; Sanford, about an hour.",
+      h1: "Airports near Port Canaveral, compared",
+      kicker: "Three airports, one toll road",
+      updated: "2026-12-12",
+      intro: [
+        "Port Canaveral is a seaport, not an airport, so there is no airport code for the cruise terminals themselves. The port gives driving directions from three airports with airline service: Orlando International (MCO), Orlando Melbourne International (MLB), and Orlando Sanford International (SFB). All three routes end the same way, east on State Road 528 to the port.",
+        "Melbourne is the closest, about 25 miles south. Orlando International is the one most passengers fly into, about 45 minutes west by the port's estimate, because it has far more flights. Sanford is the farthest, about an hour northwest. The Space Coast tourism office says it is served by Allegiant and several international and charter airlines.",
+      ],
+      sections: [
+        {
+          heading: "The three airports side by side",
+          paragraphs: [
+            "Times are the port's own estimates. Mileage comes from the Space Coast tourism office. Allow more time on a Saturday or Sunday morning, when several ships board at once.",
+          ],
+          table: {
+            caption: "Airports with directions on the Port Canaveral website, read December 12, 2026",
+            headers: ["Airport", "Distance to the port", "Drive time (port estimate)", "Route"],
+            rows: [
+              ["Orlando Melbourne International (MLB)", "About 25 to 27 miles south", "About 40 minutes", "NASA Boulevard east, US 1 north through Cocoa, then SR 528 east"],
+              ["Orlando International (MCO)", "About 45 miles west", "About 45 minutes", "North exit, then SR 528 east, a toll road, straight to the port"],
+              ["Orlando Sanford International (SFB)", "About 59 miles northwest", "About 1 hour", "SR 417 south, a toll road, for 23 miles, then SR 528 east"],
+            ],
+          },
+        },
+        {
+          heading: "Which airport to pick",
+          paragraphs: [
+            "Pick MCO if you want the most flight choices and nonstop routes. The Space Coast tourism office says 37 major airlines serve it. The drive is one road, the Beachline, from the airport to the port exits.",
+            "Pick Melbourne if it has a flight from your city at a reasonable fare. It is the shortest drive, but it has far fewer routes than MCO, so check the schedule before you plan around it.",
+            "Pick Sanford only if the fare makes up for the longer drive. It is the farthest of the three from the terminals.",
+          ],
+          links: [
+            { href: "/blog/orlando-airport-to-port-canaveral", label: "The MCO to Port Canaveral drive" },
+            { href: "/port-canaveral/hotels-near-orlando-airport", label: "Orlando airport hotels" },
+          ],
+        },
+        {
+          heading: "Which exit to take at the port",
+          paragraphs: [
+            "Every route ends on SR 528 east. The port's directions send you to Exit 54A for the north-side terminals on Charles Rowland Drive, Cruise Terminals 5, 6, 8, and 10, and to Exit 54B for the south-side terminals on Discovery Road and Christopher Columbus Drive. Put the street address from your boarding documents into the GPS, not just the port's name.",
+          ],
+          links: [
+            { href: "/port-canaveral/getting-to-the-port", label: "Driving notes and terminal addresses" },
+            { href: "/port-canaveral/cruise-lines-and-terminals", label: "Which line uses which terminal" },
+          ],
+        },
+        {
+          heading: "Landing the night before",
+          paragraphs: [
+            "If your flight lands in the evening, you can sleep near the airport and drive in the morning, or drive to Cape Canaveral that night and wake up a few minutes from the ship. From Melbourne the second option is a short drive. From MCO or Sanford, it moves the long drive to the night before, without a boarding time to meet.",
+          ],
+          links: [
+            { href: "/port-canaveral/cape-canaveral-hotels", label: "Cape Canaveral hotels by the port" },
+            { href: "/guides/florida-cruise-port-airport-distances", label: "Airport distances at every Florida port" },
+          ],
+        },
+        {
+          heading: "Sources",
+          paragraphs: [
+            "Drive times and routes come from Port Canaveral's directions page. Mileage and airline counts come from the Space Coast Office of Tourism. Both were read on December 12, 2026.",
+          ],
+          links: [
+            { href: "https://www.portcanaveral.com/port-operations/port-facilities/directions-to-the-port", label: "Port Canaveral: directions to the port" },
+            { href: "https://www.visitspacecoast.com/transportation", label: "Space Coast Office of Tourism: transportation" },
+          ],
+        },
+      ],
+      hotelTags: ["terminal"],
+      hotelTitle: "Cape Canaveral hotels for the night you land",
+      hotelIntro:
+        "These hotels are in Cape Canaveral, a few minutes from the port exits. Confirm parking and any shuttle with the hotel for your dates.",
+      showMap: true,
+      map: { lat: 28.3985, lng: -80.6135, label: "Cape Canaveral hotels near the cruise port", zoom: 13 },
+      faqs: [
+        {
+          q: "Does Port Canaveral have an airport?",
+          a: "No. Port Canaveral is a seaport. The port gives directions from three airports with airline service: Orlando Melbourne International, about 25 miles south; Orlando International, about 45 minutes west; and Orlando Sanford International, about an hour northwest.",
+        },
+        {
+          q: "What is the airport code for Port Canaveral?",
+          a: "There is no airport code for the port itself. Most cruise passengers fly into Orlando International, code MCO. The closest airport is Orlando Melbourne International, code MLB.",
+        },
+        {
+          q: "What is the closest airport to Port Canaveral?",
+          a: "Orlando Melbourne International (MLB), about 25 miles and 40 minutes south of the port by the port's estimate. It has fewer flights than Orlando International.",
+        },
+        {
+          q: "How far is Orlando airport from Port Canaveral?",
+          a: "The port estimates about 45 minutes from Orlando International by SR 528, a toll road. The Space Coast tourism office puts it at about 45 miles.",
         },
       ],
     },
@@ -755,6 +931,10 @@ const port: Port = {
             {
               href: "/port-canaveral/hotels-near-orlando-airport",
               label: "When to sleep at MCO instead",
+            },
+            {
+              href: "/port-canaveral/airports-near-port-canaveral",
+              label: "Which nearby airport to fly into",
             },
           ],
         },

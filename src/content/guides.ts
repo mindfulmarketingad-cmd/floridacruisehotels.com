@@ -244,6 +244,7 @@ const guides: Guide[] = [
           { href: "/guides/cruise-parking-vs-hotel-parking", label: "Port parking versus hotel parking" },
           { href: "/guides/park-and-cruise-explained", label: "Park-and-cruise, explained" },
           { href: "/port-everglades/cruise-and-snooze-hotels", label: "Cruise and snooze at Port Everglades" },
+          { href: "/guides/florida-cruise-port-airport-distances", label: "Airport distances at every Florida port" },
         ],
       },
       {
@@ -278,6 +279,109 @@ const guides: Guide[] = [
       {
         q: "Do Florida cruise ports take cash for parking?",
         a: "Not all of them. Port Canaveral, JAXPORT, and the Port of Palm Beach take credit cards only. PortMiami takes cash and credit cards but not debit cards.",
+      },
+    ],
+  },
+  {
+    slug: "florida-cruise-port-airport-distances",
+    nav: "Airport distances",
+    title: "How Far Is Each Florida Cruise Port From the Airport? (2026)",
+    description:
+      "Distance, drive time, and taxi fare from the nearest airport to every Florida cruise homeport, from Fort Lauderdale's 3 miles to Port Canaveral's 45, with sources.",
+    h1: "Florida cruise ports by airport distance: 3 miles to 45 miles",
+    kicker: "Airport data, December 2026",
+    updated: "2026-12-12",
+    intro: [
+      "We collected the airport-to-terminal distance, drive time, and taxi fare for every Florida cruise homeport from port, airport, and tourism office pages on December 12, 2026. The gap is wide: Port Everglades is about 3 miles from its airport, while Port Canaveral is about 45 miles from Orlando International, the airport most of its passengers use.",
+      "Key findings: Port Everglades is the closest pairing, about 3 miles and 10 minutes from Fort Lauderdale-Hollywood. Tampa, Miami, and Jacksonville are all within about 12 miles of their airports. Port Canaveral is the outlier, nearly four times farther from Orlando International than JAXPORT is from Jacksonville's airport. Tampa International publishes a $40 flat taxi rate to the cruise terminal. PortMiami publishes a rail and free trolley route from Miami International.",
+    ],
+    sections: [
+      {
+        heading: "Airport to cruise terminal, port by port",
+        paragraphs: [
+          "Each row uses the nearest airport with regular airline service. The table lists the closest pairing first. Drive times are the source's estimate and run longer on busy sailing mornings.",
+        ],
+        table: {
+          caption: "Nearest airport to each Florida cruise homeport, read December 12, 2026",
+          headers: ["Port", "Airport", "Distance", "Drive time", "Taxi or ride"],
+          rows: [
+            ["Port Everglades (Fort Lauderdale)", "Fort Lauderdale-Hollywood (FLL)", "About 3 miles", "About 10 minutes", "Metered taxi about $12, per the airport"],
+            ["Port Tampa Bay", "Tampa International (TPA)", "9.5 miles", "About 20 minutes", "$40 flat taxi rate to the cruise terminal, per the airport"],
+            ["PortMiami", "Miami International (MIA)", "About 10 miles", "About 25 minutes", "From about $24, per Holland America; Metrorail, Metromover, and a free trolley also connect"],
+            ["JAXPORT (Jacksonville)", "Jacksonville International (JAX)", "About 12 miles", "About 25 minutes", "Not published; taxi and shared-ride booths at baggage claim"],
+            ["Port of Palm Beach", "Palm Beach International (PBI)", "Not published", "About 20 minutes", "Not published"],
+            ["Port Canaveral", "Orlando Melbourne International (MLB)", "About 25 miles", "About 40 minutes", "Not published"],
+            ["Port Canaveral", "Orlando International (MCO)", "About 45 miles", "About 45 minutes", "Not published; SR 528 is a toll road"],
+          ],
+        },
+        links: [
+          { href: "/port-everglades/getting-to-the-port", label: "Getting to Port Everglades" },
+          { href: "/port-tampa-bay/getting-to-the-port", label: "Getting to Port Tampa Bay" },
+          { href: "/portmiami/getting-to-the-port", label: "Getting to PortMiami" },
+          { href: "/jaxport/getting-to-the-port", label: "Getting to JAXPORT" },
+          { href: "/port-of-palm-beach/getting-to-the-port", label: "Getting to the Port of Palm Beach" },
+          { href: "/port-canaveral/airports-near-port-canaveral", label: "Airports near Port Canaveral" },
+        ],
+      },
+      {
+        heading: "Port Canaveral is the long one",
+        paragraphs: [
+          "Every other Florida homeport is about 25 minutes or less from its airport by the sources in the table. Port Canaveral is not. Orlando International has the flights, but the port puts the drive at about 45 minutes on the Beachline toll road. Melbourne is closer, about 25 miles, but has far fewer routes. Sanford is about an hour away.",
+          "That distance is why a night in Cape Canaveral matters more here than at any other Florida port. If you land the day before, the long drive happens without luggage pressure or a boarding time.",
+        ],
+        links: [
+          { href: "/port-canaveral/cape-canaveral-hotels", label: "Cape Canaveral hotels by the port" },
+          { href: "/port-canaveral/hotels-near-orlando-airport", label: "Orlando airport hotels" },
+        ],
+      },
+      {
+        heading: "When an airport hotel makes sense",
+        paragraphs: [
+          "At Port Everglades, Tampa, and Miami, the airport is close enough that most people sleep near the port or in town and ride over in the morning. An airport hotel is mainly useful for a late landing or an early flight home after the cruise. At Port Canaveral, an airport hotel near MCO leaves you the full 45-minute drive on embarkation morning, so it only fits a very late arrival.",
+        ],
+        links: [
+          { href: "/portmiami/hotels-near-miami-airport", label: "Miami airport hotels" },
+          { href: "/port-tampa-bay/hotels-near-tampa-airport", label: "Tampa airport hotels" },
+          { href: "/guides/night-before-cruise-checklist", label: "Night-before checklist" },
+        ],
+      },
+      {
+        heading: "Sources and method",
+        paragraphs: [
+          "Figures come from these pages, read on December 12, 2026: Fort Lauderdale-Hollywood International Airport's cruise passenger page (time and taxi fare) and Holland America's Fort Lauderdale port page (distance); Tampa International Airport's ground transportation page (distance and flat fare) and Cruise Critic's Tampa port guide (time); Holland America's Miami port page (distance, time, and fare) and PortMiami's directions page (rail route); JAXPORT's cruise FAQ (distance) and Cruise Critic's Jacksonville port guide (time); Discover The Palm Beaches (time); Port Canaveral's directions page (times) and the Space Coast Office of Tourism (Orlando mileage).",
+          "Key West is left out because ships call there for the day. Airports and ports update these figures without notice, so check the source for your trip. Writers and cruise groups are welcome to cite this table. Please link to this page so readers see the current version.",
+        ],
+        links: [
+          { href: "https://www.broward.org/Airport/Passengers/CruisePassengers", label: "FLL: cruise passengers" },
+          { href: "https://www.hollandamerica.com/en/us/plan-a-cruise/get-ready-for-your-cruise/cruise-ports-and-hotels/fort-lauderdale-florida", label: "Holland America: Fort Lauderdale" },
+          { href: "https://www.tampaairport.com/ground-transportation", label: "TPA: ground transportation" },
+          { href: "https://www.cruisecritic.com/articles/tampa-bay-cruise-port-parking-address-amenity-info", label: "Cruise Critic: Tampa cruise port" },
+          { href: "https://www.hollandamerica.com/en/us/plan-a-cruise/get-ready-for-your-cruise/cruise-ports-and-hotels/miami-florida", label: "Holland America: Miami" },
+          { href: "https://www.miamidade.gov/portmiami/directions-transportation.page", label: "PortMiami: directions and transportation" },
+          { href: "https://www.jaxport.com/cruise/cruise-faq/", label: "JAXPORT: cruise FAQ" },
+          { href: "https://www.cruisecritic.com/articles/jacksonville-cruise-port-terminal-parking-address-amenity-info", label: "Cruise Critic: Jacksonville cruise port" },
+          { href: "https://www.thepalmbeaches.com/listing/port-of-palm-beach", label: "Discover The Palm Beaches: Port of Palm Beach" },
+          { href: "https://www.portcanaveral.com/port-operations/port-facilities/directions-to-the-port", label: "Port Canaveral: directions to the port" },
+          { href: "https://www.visitspacecoast.com/transportation", label: "Space Coast Office of Tourism: transportation" },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Which Florida cruise port is closest to an airport?",
+        a: "Port Everglades in Fort Lauderdale. Holland America puts it about 3 miles from Fort Lauderdale-Hollywood International, and the airport calls it about a 10-minute ride.",
+      },
+      {
+        q: "Which Florida cruise port is farthest from its airport?",
+        a: "Port Canaveral. Orlando International, where most of its passengers fly in, is about 45 miles away. Orlando Melbourne International is closer, about 25 miles.",
+      },
+      {
+        q: "How much is a taxi from Tampa airport to the cruise port?",
+        a: "Tampa International Airport lists a $40 flat taxi rate to downtown Tampa and the cruise terminal, about 9.5 miles away.",
+      },
+      {
+        q: "Can I take the train from Miami airport to the cruise port?",
+        a: "Yes. PortMiami's directions describe the Metrorail Orange Line from the airport to Government Center, the Metromover to Freedom Tower, and the free Coral Way Trolley to the port.",
       },
     ],
   },
