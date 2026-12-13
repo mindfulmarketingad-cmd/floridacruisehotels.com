@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T02:03:15.266Z",
+  "fetchedAt": "2026-12-13T00:48:48.868Z",
   "ports": {
     "port-canaveral": [
       {
@@ -48,7 +48,7 @@
         },
         "rating": 5,
         "reviewCount": 3,
-        "priceFrom": 163.53,
+        "priceFrom": 163.77,
         "currency": "USD",
         "durationLabel": "45 min",
         "productUrl": "https://www.viator.com/tours/Cape-Canaveral/Orlando-Departure-Private-Transfers-from-Orlando-City-to-Orlando-Airport-MCO/d22936-85439P936?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -220,7 +220,7 @@
         },
         "rating": 5,
         "reviewCount": 1,
-        "priceFrom": 77.93,
+        "priceFrom": 78.04,
         "currency": "USD",
         "durationLabel": "40 min",
         "productUrl": "https://www.viator.com/tours/Miami/Privat-Transfer-from-Miami-Airport-MIA-to-Port-Everglades/d662-320728P2078?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -449,23 +449,6 @@
         "productUrl": "https://www.viator.com/tours/Fort-Lauderdale/Private-Transfer-from-Fort-Lauderdale-Intl-Airport-to-Hotel-Port/d660-394603P54?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
       },
       {
-        "productCode": "116526P49",
-        "title": "Port Everglades Private Transfer from Las Olas Beach Area",
-        "description": "We're a company that offers private shuttle transportation using a brand new Mercedes Benz Sprinter or Luxury SUV from Las Olas Beach area to Port Everglades. A luxury car service is an ideal solution for both business and leisure travelers who would rather have their city transportation sorted in advance of their trip",
-        "image": {
-          "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/0b/f9/e7/1a.jpg",
-          "width": 720,
-          "height": 480,
-          "alt": ""
-        },
-        "rating": 5,
-        "reviewCount": 3,
-        "priceFrom": 60,
-        "currency": "USD",
-        "durationLabel": "20 min",
-        "productUrl": "https://www.viator.com/tours/Fort-Lauderdale/Port-Everglades-Private-Transfer-from-Las-Olas-Beach-Area/d660-116526P49?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
-      },
-      {
         "productCode": "198859P1",
         "title": "Private Double Deck Pontoon Party Cruise in Fort Lauderdale",
         "description": "Be prepared for an amazing day on Fort Lauderdale's only double deck party pontoon! With plenty of space and double the fun with the 2 levels we will hit the intracostal waterways in style. Take in the beautiful sights and views while playing your favorite music on our bluetooth speakers. Our captians will be sure to t",
@@ -493,7 +476,7 @@
           "alt": ""
         },
         "rating": 5,
-        "reviewCount": 18,
+        "reviewCount": 19,
         "priceFrom": 319,
         "currency": "USD",
         "durationLabel": "1 hr 30 min",
@@ -568,6 +551,23 @@
         "productUrl": "https://www.viator.com/tours/Fort-Lauderdale/Port-Everglades-Speed-Boat-Cruise/d660-270280P84?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
       },
       {
+        "productCode": "270280P93",
+        "title": "Sea Rocket Sunset and Holiday Lights Cruise in Fort Lauderdale",
+        "description": "Discover the most magical way to experience Fort Lauderdale this holiday season: cruising past glittering mansions as the sun sets over the city. This 60-minute adventure aboard a 65-ft speed boat takes you through the legendary \"Venice of America,\" where multimillion-dollar estates compete to outshine each other with ",
+        "image": {
+          "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/17/10/e2/8a.jpg",
+          "width": 720,
+          "height": 480,
+          "alt": ""
+        },
+        "rating": 5,
+        "reviewCount": 4,
+        "priceFrom": 26.99,
+        "currency": "USD",
+        "durationLabel": "1 hour",
+        "productUrl": "https://www.viator.com/tours/Fort-Lauderdale/Sea-Rocket-Sunset-and-Holiday-Lights-Cruise-in-Fort-Lauderdale/d660-270280P93?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
+      },
+      {
         "productCode": "394603P9",
         "title": "Private Transfer to Fort Lauderdale Airport FLL Departures",
         "description": "We provide premium & luxury airport private transfers which will ensure a smooth arrival to the Fort Lauderdale Int'l Airport, enjoy the luxury of having a private driver waiting for you at your hotel lobby or by your accommodation. Travel in luxury & comfort to the FLL Airport with our wide range of vehicles, Black Pr",
@@ -632,7 +632,7 @@
         },
         "rating": 5,
         "reviewCount": 2,
-        "priceFrom": 76.83,
+        "priceFrom": 76.94,
         "currency": "USD",
         "durationLabel": "25 min",
         "productUrl": "https://www.viator.com/tours/Tampa/Tampa-Bay-Cruise-Port-to-Tampa-Airport-TPA-Departure-Private-Transfer/d666-128285P2249?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -649,7 +649,7 @@
         },
         "rating": 5,
         "reviewCount": 2,
-        "priceFrom": 37.32,
+        "priceFrom": 37.37,
         "currency": "USD",
         "durationLabel": "25 min",
         "productUrl": "https://www.viator.com/tours/Tampa/Transfer-Taxi-Venice-Airport-Marco-Polo-VCE-Abano-Terme/d666-128285P1?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -666,7 +666,7 @@
         },
         "rating": 5,
         "reviewCount": 2,
-        "priceFrom": 109.75,
+        "priceFrom": 109.91,
         "currency": "USD",
         "durationLabel": "50 min",
         "productUrl": "https://www.viator.com/tours/Tampa/Transfer-Taxi-Venice-Airport-Marco-Polo-Venice-piazzale-Roma-up-to-4-pers/d666-128285P100?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -855,7 +855,7 @@
         },
         "rating": 5,
         "reviewCount": 1,
-        "priceFrom": 145.97,
+        "priceFrom": 146.19,
         "currency": "USD",
         "durationLabel": "35 min",
         "productUrl": "https://www.viator.com/tours/Jacksonville/Jacksonville-to-Carnival-Cruise-Port-Jacksonville-Departure-Private-Transfer/d4373-128285P2468?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -939,7 +939,7 @@
           "alt": ""
         },
         "rating": 5,
-        "reviewCount": 41,
+        "reviewCount": 42,
         "priceFrom": 48.15,
         "currency": "USD",
         "durationLabel": "1 hr 30 min",
@@ -1042,8 +1042,8 @@
           "height": 480,
           "alt": ""
         },
-        "rating": 4.978102,
-        "reviewCount": 137,
+        "rating": 4.978261,
+        "reviewCount": 138,
         "priceFrom": 290,
         "currency": "USD",
         "durationLabel": "2 hours to 4 hours",
