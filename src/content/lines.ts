@@ -51,6 +51,7 @@ const lines: CruiseLine[] = [
           { href: "/portmiami", label: "PortMiami" },
           { href: "/port-tampa-bay", label: "Port Tampa Bay" },
           { href: "/jaxport", label: "JAXPORT" },
+          { href: "/jaxport/carnival-cruise-hotels", label: "Carnival at JAXPORT: address and parking" },
           { href: "/port-everglades", label: "Port Everglades" },
         ],
       },

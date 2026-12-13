@@ -271,22 +271,179 @@ const port: Port = {
       showMap: true,
     },
     {
-      slug: "downtown-jacksonville-hotels",
-      nav: "Downtown",
-      title: "Downtown Jacksonville cruise hotels",
+      slug: "carnival-cruise-hotels",
+      nav: "Carnival",
+      title: "Carnival Cruise Port Jacksonville: Hotels, Address, Parking",
       description:
-        "Downtown and Southbank hotels before a JAXPORT cruise, and the morning drive they leave you to Heckscher Drive.",
-      h1: "Downtown Jacksonville hotels before a cruise",
-      kicker: "Riverfront night, terminal morning",
+        "Carnival sails from JAXPORT's only cruise terminal, 9810 August Drive. The address, the $17 daily lot, the airport ride, and where Carnival passengers sleep the night before.",
+      h1: "Carnival cruise port in Jacksonville: hotels, address, and parking",
+      kicker: "Carnival at JAXPORT",
+      updated: "2026-12-13",
       intro: [
-        "Downtown is the best Jacksonville hotel neighborhood if you want to be in the city. Hyatt Regency Jacksonville Riverfront faces the St. Johns. Marriott Jacksonville Downtown is on Water Street. DoubleTree by Hilton Jacksonville Riverfront is on the Southbank at 1201 Riverplace Boulevard. You can walk to dinner. You cannot walk to the ship.",
-        "The morning is a drive toward Heckscher Drive and I-295, then to August Drive. Do it with the cruise address loaded. Downtown construction and game-day traffic are the reasons to leave a buffer even though the mileage looks modest. Park at the terminal unless the hotel has already agreed to keep the car.",
+        "Carnival sails from the JAXPORT Cruise Terminal at 9810 August Drive, Jacksonville, FL 32226. JAXPORT says Carnival offers year-round four- and five-day cruises to the Bahamas from this terminal, and Carnival's own itinerary pages list Carnival Elation on Bahamas sailings from Jacksonville. Ships and itineraries change, so check the ship name on your booking.",
+        "There is only one cruise terminal, so a Carnival passenger never has to pick a terminal number here. There is also no hotel at the gate. You sleep downtown, at the beaches, or near the airport, then drive or ride to August Drive in the morning. Below are the address, the parking rate, the airport ride, and the hotels that fit each plan.",
       ],
       sections: [
         {
+          heading: "The Carnival terminal at a glance",
+          paragraphs: [
+            "Everything in this table comes from JAXPORT's own cruise pages, read on December 13, 2026.",
+          ],
+          table: {
+            caption: "JAXPORT Cruise Terminal facts for Carnival passengers, read December 13, 2026",
+            headers: ["Item", "Details"],
+            rows: [
+              ["Address", "9810 August Drive, Jacksonville, FL 32226"],
+              ["Road in", "Heckscher Drive (SR 105), Exit 41, then signs to the cruise terminal and August Drive"],
+              ["Parking", "$17 a day, tax included: $68 for a 4-day cruise, $85 for a 5-day cruise"],
+              ["Paying for parking", "Credit card on arrival; the port no longer takes parking reservations"],
+              ["Nearest airport", "Jacksonville International (JAX), about 12 miles"],
+              ["Drop-off", "Curbside drop-off at the terminal is open to any vehicle"],
+            ],
+          },
+        },
+        {
+          heading: "Where Carnival passengers stay the night before",
+          paragraphs: [
+            "Downtown is the pick for a night in the city: the riverfront Hyatt, the Marriott on Water Street, and the Southbank DoubleTree. The Points Guy puts trips from the port to downtown and the beaches at about 20 to 30 minutes.",
+            "The beaches are the pick if you will swim the day before. The Points Guy puts Jacksonville Beach about 30 minutes from the port. Airport hotels are the pick for a late flight in or an early flight home.",
+          ],
+          links: [
+            { href: "/jaxport/downtown-jacksonville-hotels", label: "Downtown Jacksonville hotels" },
+            { href: "/jaxport/jacksonville-beach-hotels", label: "Beach hotels" },
+            { href: "/jaxport/hotels-near-jacksonville-airport", label: "JAX airport hotels" },
+          ],
+        },
+        {
+          heading: "Parking for a Carnival sailing",
+          paragraphs: [
+            "The port lot is beside the terminal, open, with no assigned spaces, and JAXPORT says it is well lit and watched by port security around the clock. Space is not limited, so you do not need to book ahead. Oversized RVs pay $34 a day.",
+            "A hotel can beat that only if it puts the parking for the whole cruise and the ride back to your car in writing. Most Carnival sailings here are four or five nights, so the port lot costs $68 or $85 in total.",
+          ],
+          links: [
+            { href: "/jaxport/cruise-parking", label: "JAXPORT cruise parking" },
+            { href: "/guides/florida-cruise-port-parking-costs", label: "Parking costs at every Florida port" },
+          ],
+        },
+        {
+          heading: "Sailing day and return day",
+          paragraphs: [
+            "Carnival gives each passenger an arrival appointment, and JAXPORT asks embarking passengers to come during that window. On return day, the port says self-assist debarkation starts around 7:15 a.m. and general debarkation around 10:15 a.m. Book a flight home with that in mind.",
+            "From the airport, The Points Guy says rides often cost about $30 one way. JAXPORT says a franchised taxi service runs from the terminal to the airport.",
+          ],
+          links: [
+            { href: "/jaxport/getting-to-the-port", label: "Directions to August Drive" },
+            { href: "/cruise-lines/carnival", label: "Carnival hotels at other Florida ports" },
+          ],
+        },
+        {
+          heading: "Sources",
+          paragraphs: [
+            "Terminal, parking, airport, and debarkation details come from JAXPORT's cruise FAQ and parking pages. The ship comes from Carnival's itinerary page. Drive times and the airport fare come from The Points Guy's Jacksonville port guide. All were read on December 13, 2026.",
+          ],
+          links: [
+            { href: "https://www.jaxport.com/cruise/cruise-faq/", label: "JAXPORT: cruise FAQ" },
+            { href: "https://www.jaxport.com/cruise/parking-directions/", label: "JAXPORT: parking and directions" },
+            { href: "https://carnival.com/itinerary/5-day-the-bahamas-cruise/jacksonville/elation/5-days/bm4", label: "Carnival: Bahamas from Jacksonville" },
+            { href: "https://thepointsguy.com/cruise/jacksonville-cruise-port-guide/", label: "The Points Guy: Jacksonville cruise port guide" },
+          ],
+        },
+      ],
+      hotelTags: ["downtown", "beach", "airport"],
+      hotelTitle: "Hotels for a Carnival night in Jacksonville",
+      hotelIntro:
+        "Downtown, beach, and airport hotels. Each is a drive to the terminal, so confirm any parking or shuttle with the hotel for your dates.",
+      showMap: true,
+      map: { lat: 30.4071, lng: -81.5763, label: "JAXPORT Cruise Terminal, 9810 August Drive", zoom: 11 },
+      faqs: [
+        {
+          q: "What is the address of the Carnival cruise port in Jacksonville?",
+          a: "9810 August Drive, Jacksonville, FL 32226. It is JAXPORT's only cruise terminal, off Heckscher Drive (SR 105) in northeast Jacksonville.",
+        },
+        {
+          q: "How much is parking at the Jacksonville Carnival cruise port?",
+          a: "JAXPORT charges $17 a day, tax included, for a car: $68 for a 4-day cruise and $85 for a 5-day cruise. Pay by credit card on arrival. The port no longer takes parking reservations.",
+        },
+        {
+          q: "Which Carnival ship sails from Jacksonville?",
+          a: "Carnival's itinerary pages list Carnival Elation on Bahamas cruises from Jacksonville. Ships can change, so check the ship on your booking.",
+        },
+        {
+          q: "How far is the Jacksonville cruise port from the airport?",
+          a: "JAXPORT says Jacksonville International is about 12 miles from the cruise terminal. The Points Guy puts the drive at about 20 to 25 minutes.",
+        },
+      ],
+    },
+    {
+      slug: "downtown-jacksonville-hotels",
+      nav: "Downtown",
+      title: "Downtown Jacksonville Hotels Near the Cruise Port (2026)",
+      description:
+        "Downtown and Southbank hotels before a JAXPORT cruise: the drive to 9810 August Drive, the $17 daily terminal lot, the JAX airport distance, and which hotel fits which plan.",
+      h1: "Downtown Jacksonville hotels before a cruise",
+      kicker: "Riverfront night, terminal morning",
+      updated: "2026-12-13",
+      intro: [
+        "Downtown is the best Jacksonville hotel neighborhood if you want an evening in the city before your cruise. Hyatt Regency Jacksonville Riverfront faces the St. Johns River. Marriott Jacksonville Downtown is on Water Street. DoubleTree by Hilton Jacksonville Riverfront is on the Southbank at 1201 Riverplace Boulevard. You can walk to dinner. You cannot walk to the ship.",
+        "The cruise terminal is 9810 August Drive, off Heckscher Drive in northeast Jacksonville. The Points Guy puts trips between the port and downtown at about 20 to 30 minutes. Load the full address, leave a buffer for downtown traffic, and park at the terminal lot unless your hotel has agreed in writing to keep the car.",
+      ],
+      sections: [
+        {
+          heading: "Downtown against the other places to stay",
+          paragraphs: [
+            "Distances and drive times below come from JAXPORT and The Points Guy, read on December 13, 2026. Allow longer on a busy Saturday.",
+          ],
+          table: {
+            caption: "Where to sleep before a JAXPORT cruise, read December 13, 2026",
+            headers: ["Where you sleep", "Drive to the terminal", "Best for"],
+            rows: [
+              ["Downtown and Southbank", "About 20 to 30 minutes (The Points Guy)", "Dinner on the river and an evening in the city"],
+              ["Jacksonville Beach and Atlantic Beach", "About 30 minutes (The Points Guy)", "A day at the ocean before you sail"],
+              ["Jacksonville International (JAX) area", "About 12 miles (JAXPORT); about 20 to 25 minutes (The Points Guy)", "A late flight in or an early flight home"],
+            ],
+          },
+          links: [
+            { href: "/jaxport/jacksonville-beach-hotels", label: "Beach hotels" },
+            { href: "/jaxport/hotels-near-jacksonville-airport", label: "JAX airport hotels" },
+          ],
+        },
+        {
+          heading: "The morning drive",
+          paragraphs: [
+            "JAXPORT's directions use Exit 41 for Heckscher Drive (SR 105), then signs to the cruise terminal and a turn onto August Drive. Type the street address, not just JAXPORT, because the port also runs cargo terminals that a map pin can send you to. Curbside drop-off at the cruise terminal is open to any vehicle, so a rideshare or a friend can drop you at the door.",
+          ],
+          links: [
+            { href: "/jaxport/getting-to-the-port", label: "Directions to August Drive" },
+          ],
+        },
+        {
+          heading: "Parking: the terminal lot or the hotel",
+          paragraphs: [
+            "JAXPORT's lot is beside the terminal and costs $17 a day, tax included: $68 for a 4-day cruise and $85 for a 5-day cruise. You pay by credit card when you arrive, and the port says space is not limited.",
+            "A downtown hotel garage is only the better choice if the hotel quotes a price for every night you are at sea and explains how you get back to the car. Without that in writing, drive to the terminal and park there.",
+          ],
+          links: [
+            { href: "/jaxport/cruise-parking", label: "JAXPORT cruise parking" },
+          ],
+        },
+        {
           heading: "Who should pick downtown",
           paragraphs: [
-            "Anyone spending a full evening in Jacksonville, and anyone who would rather look at the river than at an airport parking lot. Beach people should keep scrolling. Late flights should sleep at JAX and skip downtown until a future trip.",
+            "Anyone spending a full evening in Jacksonville, and anyone who would rather look at the river than at an airport parking lot. Beach people should pick an oceanfront hotel. Late flights should sleep near JAX and leave downtown for another trip.",
+          ],
+          links: [
+            { href: "/jaxport/carnival-cruise-hotels", label: "Carnival at JAXPORT: address and parking" },
+          ],
+        },
+        {
+          heading: "Sources",
+          paragraphs: [
+            "Terminal, parking, and airport details come from JAXPORT's cruise FAQ and parking pages. Drive times come from The Points Guy's Jacksonville port guide. All were read on December 13, 2026.",
+          ],
+          links: [
+            { href: "https://www.jaxport.com/cruise/cruise-faq/", label: "JAXPORT: cruise FAQ" },
+            { href: "https://www.jaxport.com/cruise/parking-directions/", label: "JAXPORT: parking and directions" },
+            { href: "https://thepointsguy.com/cruise/jacksonville-cruise-port-guide/", label: "The Points Guy: Jacksonville cruise port guide" },
           ],
         },
       ],
@@ -295,6 +452,24 @@ const port: Port = {
       hotelIntro: "A drive from the terminal, which is the normal Jacksonville cruise stay.",
       showMap: true,
       map: { lat: 30.324, lng: -81.658, label: "Downtown Jacksonville", zoom: 13 },
+      faqs: [
+        {
+          q: "How far is downtown Jacksonville from the cruise port?",
+          a: "The Points Guy puts trips between the port and downtown at about 20 to 30 minutes. The terminal is 9810 August Drive, off Heckscher Drive in northeast Jacksonville.",
+        },
+        {
+          q: "Which downtown Jacksonville hotels are closest to the cruise terminal?",
+          a: "None of them is close enough to walk. The riverfront Hyatt Regency, Marriott Jacksonville Downtown, and the Southbank DoubleTree are all a drive or rideshare to August Drive.",
+        },
+        {
+          q: "Can I park at a downtown hotel during my cruise?",
+          a: "Only if the hotel agrees in writing and quotes a price for every night you are away. Otherwise park at the JAXPORT lot beside the terminal, $17 a day with tax included.",
+        },
+        {
+          q: "Is downtown or the airport better before a Jacksonville cruise?",
+          a: "Downtown is better for an evening out. An airport hotel is better for a late arrival or an early flight home. JAXPORT says the airport is about 12 miles from the terminal.",
+        },
+      ],
     },
     {
       slug: "jacksonville-beach-hotels",
@@ -449,6 +624,7 @@ const port: Port = {
           ],
           links: [
             { href: "/guides/cruise-parking-vs-hotel-parking", label: "Hotel lot versus port lot" },
+            { href: "/jaxport/carnival-cruise-hotels", label: "Carnival at JAXPORT" },
           ],
         },
       ],
@@ -544,6 +720,7 @@ const port: Port = {
           heading: "Related reading",
           paragraphs: ["Carnival is the line that defines this port. The hotel pages still depend on where you want to sleep."],
           links: [
+            { href: "/jaxport/carnival-cruise-hotels", label: "Carnival at JAXPORT: hotels, address, parking" },
             { href: "/cruise-lines/carnival", label: "Carnival hotels by Florida port" },
             { href: "/cruise-lines/norwegian", label: "Norwegian in Florida" },
             { href: "/jaxport/getting-to-the-port", label: "Directions" },

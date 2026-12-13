@@ -23,33 +23,54 @@ const port: Port = {
   ],
   terminals: [
     {
-      name: "Terminal A",
-      address: "2000 North Cruise Boulevard, Miami",
+      name: "Terminal AA",
+      address: "2200 North Cruise Boulevard, Miami, FL",
       notes:
-        "Royal Caribbean's Crown of Miami terminal. Confirm the letter on your documents. Royal Caribbean also points some sailings elsewhere.",
+        "MSC Cruises' terminal, opened in 2025. Garage AA shares the address.",
+    },
+    {
+      name: "Terminal A",
+      address: "2000 North Cruise Boulevard, Miami, FL",
+      notes:
+        "Royal Caribbean's Crown of Miami terminal. Garage A shares the address. Confirm the letter on your documents, because Royal Caribbean also uses other terminals.",
     },
     {
       name: "Terminal B",
-      address: "PortMiami",
+      address: "1761 North Cruise Boulevard, Miami, FL",
       notes:
-        "Norwegian Cruise Line's Pearl of Miami. The county describes it as NCL's terminal.",
+        "Norwegian Cruise Line's Pearl of Miami. Garage B is at 1756 North Cruise Boulevard.",
     },
     {
       name: "Terminal C",
-      address: "PortMiami",
-      notes: "Used by more than one line. The boarding pass names it when it is yours.",
+      address: "1741 and 1751 North Cruise Boulevard, Miami, FL",
+      notes: "Used by several lines. The boarding pass names it when it is yours. Garage C is at 1648 North Cruise Boulevard.",
     },
     {
-      name: "Terminals D, E, and F",
-      address: "PortMiami",
+      name: "Terminals D and E",
+      address: "1435 (D) and 1265 (E) North Cruise Boulevard, Miami, FL",
       notes:
-        "Carnival's terminals. The county notes D and E were expanded for larger ships and F was renovated.",
+        "Carnival's terminals, expanded in 2018 for larger ships. Garage D is at 1400 North Cruise Boulevard.",
+    },
+    {
+      name: "Terminal F",
+      address: "1103 North Cruise Boulevard, Miami, FL",
+      notes: "Carnival's third terminal here, renovated in 2022. Read the letter on your documents before you park.",
     },
     {
       name: "Terminal G",
-      address: "West end of PortMiami",
+      address: "909 North Cruise Boulevard, Miami, FL",
       notes:
-        "A Royal Caribbean terminal the county said was under construction, with an opening targeted for 2027. Do not navigate there unless your documents name it.",
+        "A Royal Caribbean terminal the county expects to open in 2027. Do not navigate there unless your documents name it. Garage G is at 921 North America Way.",
+    },
+    {
+      name: "Terminal J",
+      address: "1120 Caribbean Way, Miami, FL",
+      notes: "A small terminal for boutique and luxury ships. Garage J is at 1122 Caribbean Way.",
+    },
+    {
+      name: "Terminal V",
+      address: "718 West Cruise Boulevard, Miami, FL",
+      notes: "Virgin Voyages' terminal, opened in 2022.",
     },
   ],
   hotels: [
@@ -704,6 +725,7 @@ const port: Port = {
             "The hotels for this port are on the mainland. Pick the neighborhood after you know you are definitely sailing from Miami and not from Port Everglades, which is a different county and a different morning.",
           ],
           links: [
+            { href: "/guides/florida-cruise-terminal-addresses", label: "Every Florida cruise terminal address" },
             { href: "/cruise-lines/royal-caribbean", label: "Royal Caribbean in Florida" },
             { href: "/cruise-lines/carnival", label: "Carnival in Florida" },
             { href: "/cruise-lines/virgin-voyages", label: "Virgin Voyages" },

@@ -24,16 +24,40 @@ const port: Port = {
   ],
   terminals: [
     {
-      name: "North terminals, including Terminals 2 and 4",
-      address: "SE 17th Street entrance, Fort Lauderdale",
+      name: "Terminal 2",
+      address: "1801 SE 20th Street, Fort Lauderdale, FL 33316",
       notes:
-        "Just inside the SE 17th Street Causeway entrance, beside the convention center. Princess calls Terminal 2 its preferred terminal, and Terminal 4 has been used for Disney sailings. The Heron Parking Garage serves both. Confirm the number on your documents.",
+        "North end, through the SE 17th Street entrance beside the convention center. Princess calls it its preferred terminal. Park in the Heron Parking Garage.",
     },
     {
-      name: "South terminals, including 18, 19, 21, 25, 26, and 29",
-      address: "Eisenhower Boulevard and Eller Drive",
+      name: "Terminal 4",
+      address: "1800 SE 20th Street, Fort Lauderdale, FL 33316",
       notes:
-        "A separate group farther south, closer to the airport side of the port. Not a walk from the 17th Street hotels. Celebrity, Holland America, Royal Caribbean, and others use this complex depending on the ship. The Palm Parking Garage serves Terminals 19, 21, 25, 26, and 29.",
+        "Across from Terminal 2 at the north end. Disney lists it for Port Everglades sailings. Park in the Heron Parking Garage.",
+    },
+    {
+      name: "Terminal 19",
+      address: "2019 Eller Drive, Fort Lauderdale, FL 33316",
+      notes:
+        "South complex, closer to the airport side of the port. Holland America lists it. Park in the Palm Parking Garage.",
+    },
+    {
+      name: "Terminal 21",
+      address: "2021 Eller Drive, Fort Lauderdale, FL 33316",
+      notes:
+        "South complex. Holland America lists it. Park in the Palm Parking Garage.",
+    },
+    {
+      name: "Terminal 26",
+      address: "2026 Eller Drive, Fort Lauderdale, FL 33316",
+      notes:
+        "South complex. Holland America and Disney both list it. Park in the Palm Parking Garage.",
+    },
+    {
+      name: "Terminals 18, 25, and 29",
+      address: "South complex, off Eisenhower Boulevard and Eller Drive",
+      notes:
+        "Other south-side terminals used by Celebrity, Royal Caribbean, and other lines depending on the ship. The Palm Parking Garage serves 25 and 29, with a shuttle to 29. Terminal 18 uses surface Lot 18. Use the address on your boarding documents. Not a walk from the 17th Street hotels.",
     },
   ],
   hotels: [

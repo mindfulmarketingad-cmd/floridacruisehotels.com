@@ -245,6 +245,7 @@ const guides: Guide[] = [
           { href: "/guides/park-and-cruise-explained", label: "Park-and-cruise, explained" },
           { href: "/port-everglades/cruise-and-snooze-hotels", label: "Cruise and snooze at Port Everglades" },
           { href: "/guides/florida-cruise-port-airport-distances", label: "Airport distances at every Florida port" },
+          { href: "/guides/florida-cruise-terminal-addresses", label: "Every Florida cruise terminal address" },
         ],
       },
       {
@@ -382,6 +383,113 @@ const guides: Guide[] = [
       {
         q: "Can I take the train from Miami airport to the cruise port?",
         a: "Yes. PortMiami's directions describe the Metrorail Orange Line from the airport to Government Center, the Metromover to Freedom Tower, and the free Coral Way Trolley to the port.",
+      },
+    ],
+  },
+  {
+    slug: "florida-cruise-terminal-addresses",
+    nav: "Terminal addresses",
+    title: "Every Florida Cruise Terminal Address, With Parking (2026)",
+    description:
+      "Street addresses for 26 cruise terminals at six Florida homeports, with the line each port or cruise line names and the garage or exit to use. Sourced from port and line pages.",
+    h1: "Florida cruise terminal addresses: 26 terminals at six ports",
+    kicker: "Terminal directory, December 2026",
+    updated: "2026-12-13",
+    intro: [
+      "We collected the street address of every Florida cruise terminal we could confirm on a port or cruise line page on December 13, 2026: 26 terminals at PortMiami, Port Everglades, Port Canaveral, Port Tampa Bay, JAXPORT, and the Port of Palm Beach. Each row also gives the line the port or line names for that terminal, and the garage, lot, or highway exit that goes with it.",
+      "Key findings: PortMiami has the most terminals, ten, all on Dodge Island and mostly on North Cruise Boulevard. Port Canaveral splits its seven terminals between two exits off SR 528, 54A and 54B, so the wrong exit puts you on the wrong side of the harbor. JAXPORT and the Port of Palm Beach each have a single terminal. Port Everglades terminal numbers match their street numbers on Eller Drive: Terminal 19 is 2019, Terminal 21 is 2021, and Terminal 26 is 2026.",
+    ],
+    sections: [
+      {
+        heading: "The directory",
+        paragraphs: [
+          "Lines are listed only where the port or the line itself names them. Terminal assignments change, so the terminal on your boarding documents always wins over this table.",
+        ],
+        table: {
+          caption: "Florida cruise terminal addresses, read December 13, 2026",
+          headers: ["Port", "Terminal", "Street address", "Line named", "Parking or exit"],
+          rows: [
+            ["PortMiami", "AA", "2200 N Cruise Blvd, Miami", "MSC Cruises", "Garage AA, same address"],
+            ["PortMiami", "A", "2000 N Cruise Blvd, Miami", "Royal Caribbean", "Garage A, same address"],
+            ["PortMiami", "B", "1761 N Cruise Blvd, Miami", "Norwegian", "Garage B, 1756 N Cruise Blvd"],
+            ["PortMiami", "C", "1741 and 1751 N Cruise Blvd, Miami", "Several lines", "Garage C, 1648 N Cruise Blvd"],
+            ["PortMiami", "D", "1435 N Cruise Blvd, Miami", "Carnival", "Garage D, 1400 N Cruise Blvd"],
+            ["PortMiami", "E", "1265 N Cruise Blvd, Miami", "Carnival", "Lot E, per the port map"],
+            ["PortMiami", "F", "1103 N Cruise Blvd, Miami", "Carnival", "See the port map"],
+            ["PortMiami", "G", "909 N Cruise Blvd, Miami", "Royal Caribbean, expected 2027", "Garage G, 921 N America Way"],
+            ["PortMiami", "J", "1120 Caribbean Way, Miami", "Boutique and luxury ships", "Garage J, 1122 Caribbean Way"],
+            ["PortMiami", "V", "718 West Cruise Blvd, Miami", "Virgin Voyages", "See the port map"],
+            ["Port Everglades", "2", "1801 SE 20th St, Fort Lauderdale, FL 33316", "Princess, Disney", "Heron Parking Garage"],
+            ["Port Everglades", "4", "1800 SE 20th St, Fort Lauderdale, FL 33316", "Disney", "Heron Parking Garage"],
+            ["Port Everglades", "19", "2019 Eller Dr, Fort Lauderdale, FL 33316", "Holland America", "Palm Parking Garage"],
+            ["Port Everglades", "21", "2021 Eller Dr, FL 33316", "Holland America", "Palm Parking Garage"],
+            ["Port Everglades", "26", "2026 Eller Dr, Fort Lauderdale, FL 33316", "Holland America, Disney", "Palm Parking Garage"],
+            ["Port Canaveral", "1", "9050 Discovery Rd, Cape Canaveral, FL 32920", "Not posted by terminal", "SR 528 Exit 54B"],
+            ["Port Canaveral", "2", "180 Christopher Columbus Dr, Cape Canaveral, FL 32920", "Not posted by terminal", "SR 528 Exit 54B"],
+            ["Port Canaveral", "3", "220 Christopher Columbus Dr, Cape Canaveral, FL 32920", "Not posted by terminal", "SR 528 Exit 54B"],
+            ["Port Canaveral", "5", "9245 Charles Rowland Dr, Cape Canaveral, FL 32920", "Not posted by terminal", "SR 528 Exit 54A"],
+            ["Port Canaveral", "6", "9241 Charles Rowland Dr, Cape Canaveral, FL 32920", "Not posted by terminal", "SR 528 Exit 54A; garage"],
+            ["Port Canaveral", "8", "9155 Charles Rowland Dr, Cape Canaveral, FL 32920", "Not posted by terminal", "SR 528 Exit 54A; garage"],
+            ["Port Canaveral", "10", "9005 Charles Rowland Dr, Cape Canaveral, FL 32920", "Not posted by terminal", "SR 528 Exit 54A; garage"],
+            ["Port Tampa Bay", "2", "651 Channelside Dr, Tampa, FL 33602", "Not posted by terminal", "Port parking; see the port's parking page"],
+            ["Port Tampa Bay", "3", "815 Channelside Dr, Tampa, FL 33602", "Not posted by terminal", "Garage across the street, per the port"],
+            ["Port Tampa Bay", "6", "1333 McKay St, Tampa, FL 33602", "Not posted by terminal", "Port parking; see the port's parking page"],
+            ["JAXPORT", "Cruise Terminal", "9810 August Dr, Jacksonville, FL 32226", "Carnival year-round; Norwegian seasonal", "Lot beside the terminal, $17 a day"],
+            ["Port of Palm Beach", "Cruise Terminal", "1 E 11th St, Riviera Beach, FL 33404", "Margaritaville at Sea", "On-site cruise parking"],
+          ],
+        },
+        links: [
+          { href: "/guides/florida-cruise-port-parking-costs", label: "Parking rates at every Florida port" },
+          { href: "/guides/florida-cruise-port-airport-distances", label: "Airport distances at every Florida port" },
+        ],
+      },
+      {
+        heading: "Why the street address matters",
+        paragraphs: [
+          "Every one of these ports also handles cargo, and a map pin that only says the port's name can send you to a freight gate. At PortMiami the letter decides which stretch of North Cruise Boulevard you need. At Port Everglades the north terminals are reached from SE 17th Street and the south terminals from Eller Drive, which are different entrances. At Port Canaveral the exit off SR 528 decides which side of the harbor you end up on.",
+          "Type the full street address from your boarding documents, not just the port. If your documents name a terminal that is not in this table, use the documents.",
+        ],
+        links: [
+          { href: "/portmiami/getting-to-the-port", label: "PortMiami directions" },
+          { href: "/port-everglades/getting-to-the-port", label: "Port Everglades directions" },
+          { href: "/port-canaveral/getting-to-the-port", label: "Port Canaveral directions" },
+          { href: "/port-tampa-bay/getting-to-the-port", label: "Port Tampa Bay directions" },
+          { href: "/jaxport/carnival-cruise-hotels", label: "Carnival at JAXPORT" },
+        ],
+      },
+      {
+        heading: "Sources and method",
+        paragraphs: [
+          "PortMiami addresses and garages come from Miami-Dade County's PortMiami street map, and its lines from the county's cruise terminals page. Port Everglades addresses come from Disney Cruise Line's and Holland America's Fort Lauderdale pages, which also name their terminals and garages. Port Canaveral addresses come from the port's terminal map and exits from its directions page. Tampa, Jacksonville, and Palm Beach addresses come from each port's own pages. All were read on December 12 and 13, 2026. You may cite or link this table; please link back to this page.",
+        ],
+        links: [
+          { href: "https://www.miamidade.gov/portmiami/library/portmiami-cruise-guide-street-map.pdf", label: "PortMiami: cruise guide street map (PDF)" },
+          { href: "https://www.miamidade.gov/portmiami/cruise-terminals.page", label: "PortMiami: cruise terminals" },
+          { href: "https://disneycruise.disney.go.com/cruise-destinations/ports/fll-terminal-information/", label: "Disney Cruise Line: Port Everglades terminals" },
+          { href: "https://www.hollandamerica.com/en/us/plan-a-cruise/get-ready-for-your-cruise/cruise-ports-and-hotels/fort-lauderdale-florida", label: "Holland America: Fort Lauderdale" },
+          { href: "https://www.portcanaveral.com/port-operations/port-facilities/directions-to-the-port", label: "Port Canaveral: directions to the port" },
+          { href: "https://www.porttb.com/facilities-terminals", label: "Port Tampa Bay: facilities and terminals" },
+          { href: "https://www.jaxport.com/cruise/cruise-faq/", label: "JAXPORT: cruise FAQ" },
+          { href: "https://portofpalmbeach.com/217/Parking-Information", label: "Port of Palm Beach: parking" },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How many cruise terminals are in Florida?",
+        a: "This directory lists 26 homeport cruise terminals at six ports: 10 at PortMiami, 5 numbered terminals with published addresses at Port Everglades, 7 at Port Canaveral, 3 at Port Tampa Bay, and one each at JAXPORT and the Port of Palm Beach. Port Everglades has other south-side terminals without published street addresses.",
+      },
+      {
+        q: "What address do I put in the GPS for a Florida cruise?",
+        a: "The street address of the terminal named on your boarding documents, not the port's general address. At PortMiami, for example, Terminal A is 2000 North Cruise Boulevard and Terminal B is 1761 North Cruise Boulevard.",
+      },
+      {
+        q: "Which Port Canaveral exit do I take?",
+        a: "Exit 54A off SR 528 for the north-side terminals on Charles Rowland Drive (5, 6, 8, and 10), and Exit 54B for the south-side terminals on Discovery Road and Christopher Columbus Drive (1, 2, and 3).",
+      },
+      {
+        q: "What is the address of Port Everglades Terminal 26?",
+        a: "2026 Eller Drive, Fort Lauderdale, FL 33316, per Disney Cruise Line and Holland America. Both name the Palm Parking Garage for it.",
       },
     ],
   },
