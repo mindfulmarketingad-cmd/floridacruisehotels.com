@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T00:48:48.868Z",
+  "fetchedAt": "2026-12-14T00:25:31.889Z",
   "ports": {
     "port-canaveral": [
       {
@@ -939,7 +939,7 @@
           "alt": ""
         },
         "rating": 5,
-        "reviewCount": 42,
+        "reviewCount": 43,
         "priceFrom": 48.15,
         "currency": "USD",
         "durationLabel": "1 hr 30 min",
@@ -1044,7 +1044,7 @@
         },
         "rating": 4.978261,
         "reviewCount": 138,
-        "priceFrom": 290,
+        "priceFrom": 261,
         "currency": "USD",
         "durationLabel": "2 hours to 4 hours",
         "productUrl": "https://www.viator.com/tours/West-Palm-Beach/West-Palm-Beach-Private-Boat-Cruise-and-Tour-with-a-Captain/d24204-5519716P1?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
