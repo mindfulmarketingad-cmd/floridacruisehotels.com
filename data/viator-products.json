@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T05:59:12.651Z",
+  "fetchedAt": "2026-12-16T04:01:58.139Z",
   "ports": {
     "port-canaveral": [
       {
@@ -167,7 +167,7 @@
         },
         "rating": 5,
         "reviewCount": 18,
-        "priceFrom": 235,
+        "priceFrom": 240,
         "currency": "USD",
         "durationLabel": "20 min to 50 min",
         "productUrl": "https://www.viator.com/tours/Orlando/Orlando-Airport-MCO-Luxury-SUV-Private-Transfer-To-From/d663-458736P1?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -476,7 +476,7 @@
           "alt": ""
         },
         "rating": 5,
-        "reviewCount": 19,
+        "reviewCount": 20,
         "priceFrom": 319,
         "currency": "USD",
         "durationLabel": "1 hr 30 min",
@@ -493,7 +493,7 @@
           "alt": ""
         },
         "rating": 5,
-        "reviewCount": 11,
+        "reviewCount": 12,
         "priceFrom": 125,
         "currency": "USD",
         "durationLabel": "30 min",
@@ -939,7 +939,7 @@
           "alt": ""
         },
         "rating": 5,
-        "reviewCount": 43,
+        "reviewCount": 44,
         "priceFrom": 48.15,
         "currency": "USD",
         "durationLabel": "1 hr 30 min",
