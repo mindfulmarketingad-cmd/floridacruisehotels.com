@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T14:50:31.149Z",
+  "fetchedAt": "2026-12-20T14:59:59.610Z",
   "ports": {
     "port-canaveral": [
       {
@@ -493,7 +493,7 @@
           "alt": ""
         },
         "rating": 5,
-        "reviewCount": 13,
+        "reviewCount": 14,
         "priceFrom": 125,
         "currency": "USD",
         "durationLabel": "30 min",
@@ -562,7 +562,7 @@
         },
         "rating": 5,
         "reviewCount": 4,
-        "priceFrom": 29.99,
+        "priceFrom": 35.99,
         "currency": "USD",
         "durationLabel": "1 hour",
         "productUrl": "https://www.viator.com/tours/Fort-Lauderdale/Sea-Rocket-Sunset-and-Holiday-Lights-Cruise-in-Fort-Lauderdale/d660-270280P93?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -740,23 +740,6 @@
         "productUrl": "https://www.viator.com/tours/Tampa/Ultimate-Tampa-E-Bike-Sightseeing-Tour/d666-5629986P3?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
       },
       {
-        "productCode": "404648P4",
-        "title": "Private Christmas Tour to Winter Village, Bayshore and Hyde Park",
-        "description": "By booking our tour, up to five guests are provided pickup, drop off and transportation by a custom Golf Cart between some of the best Christmas Light's and Christmas Events Tampa has to offer. This tour lasts 1.5 hours. This tour provides the transportation in a fun and unique way to see the City of Tampa and experien",
-        "image": {
-          "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/12/37/19/18.jpg",
-          "width": 720,
-          "height": 480,
-          "alt": ""
-        },
-        "rating": 5,
-        "reviewCount": 17,
-        "priceFrom": 150,
-        "currency": "USD",
-        "durationLabel": "1 hr 30 min",
-        "productUrl": "https://www.viator.com/tours/Tampa/Christmas-Winter-Village-Bayshore-and-Hyde-Park-Tour-by-Golf-Cart/d666-404648P4?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
-      },
-      {
         "productCode": "404648P3",
         "title": "Private Brewery Tour by Golf Cart - Tampa Heights",
         "description": "By booking our tour, up to five guests are provided pickup, drop off and transportation between up to five breweries. There are five breweries in The Heights pre-selected, but riders have the option to modify their trip from a full list of locations. All riders must be 21 years of age or older. This tour lasts 2.5 hour",
@@ -823,6 +806,23 @@
         "currency": "USD",
         "durationLabel": "3 hours",
         "productUrl": "https://www.viator.com/tours/Tampa/Downtown-Tampa-Food-Walking-Tour-by-Tampa-Bay-Food-Tours/d666-89735P3?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
+      },
+      {
+        "productCode": "5571341P2",
+        "title": "State Forest ATV Tours minutes from Orlando and Tampa",
+        "description": "We have 2600 acres of trails going through the Withlacoohee State Forest. Park entry, Gas, drinks and safety gear are included with rental. Woods ATV Rentals is centrally located minutes away from Orlando and Tampa. Making us the perfect getaway from city life. 1hr to full day rentals are available. This excursion will",
+        "image": {
+          "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/7d/de/35.jpg",
+          "width": 720,
+          "height": 480,
+          "alt": ""
+        },
+        "rating": 5,
+        "reviewCount": 7,
+        "priceFrom": 125,
+        "currency": "USD",
+        "durationLabel": "1 hour",
+        "productUrl": "https://www.viator.com/tours/Tampa/State-Forest-ATV-Tours-minutes-from-Orlando-Tampa/d666-5571341P2?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
       }
     ],
     "jaxport": [
@@ -1369,7 +1369,7 @@
         },
         "rating": 5,
         "reviewCount": 33,
-        "priceFrom": 748.98,
+        "priceFrom": 779,
         "currency": "USD",
         "durationLabel": "4 hours",
         "productUrl": "https://www.viator.com/tours/Key-West/Seas-the-Day-Your-Charter-Your-Way/d661-7506P9?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
