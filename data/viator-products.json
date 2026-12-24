@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T16:13:24.302Z",
+  "fetchedAt": "2026-12-24T16:03:23.088Z",
   "ports": {
     "port-canaveral": [
       {
@@ -48,7 +48,7 @@
         },
         "rating": 5,
         "reviewCount": 3,
-        "priceFrom": 162.32,
+        "priceFrom": 162.25,
         "currency": "USD",
         "durationLabel": "45 min",
         "productUrl": "https://www.viator.com/tours/Cape-Canaveral/Orlando-Departure-Private-Transfers-from-Orlando-City-to-Orlando-Airport-MCO/d22936-85439P936?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -220,7 +220,7 @@
         },
         "rating": 5,
         "reviewCount": 1,
-        "priceFrom": 77.35,
+        "priceFrom": 77.31,
         "currency": "USD",
         "durationLabel": "40 min",
         "productUrl": "https://www.viator.com/tours/Miami/Privat-Transfer-from-Miami-Airport-MIA-to-Port-Everglades/d662-320728P2078?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -632,7 +632,7 @@
         },
         "rating": 5,
         "reviewCount": 2,
-        "priceFrom": 76.26,
+        "priceFrom": 76.22,
         "currency": "USD",
         "durationLabel": "25 min",
         "productUrl": "https://www.viator.com/tours/Tampa/Tampa-Bay-Cruise-Port-to-Tampa-Airport-TPA-Departure-Private-Transfer/d666-128285P2249?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -649,7 +649,7 @@
         },
         "rating": 5,
         "reviewCount": 2,
-        "priceFrom": 37.04,
+        "priceFrom": 37.02,
         "currency": "USD",
         "durationLabel": "25 min",
         "productUrl": "https://www.viator.com/tours/Tampa/Transfer-Taxi-Venice-Airport-Marco-Polo-VCE-Abano-Terme/d666-128285P1?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -666,7 +666,7 @@
         },
         "rating": 5,
         "reviewCount": 2,
-        "priceFrom": 108.94,
+        "priceFrom": 108.89,
         "currency": "USD",
         "durationLabel": "50 min",
         "productUrl": "https://www.viator.com/tours/Tampa/Transfer-Taxi-Venice-Airport-Marco-Polo-Venice-piazzale-Roma-up-to-4-pers/d666-128285P100?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -855,7 +855,7 @@
         },
         "rating": 5,
         "reviewCount": 1,
-        "priceFrom": 98.04,
+        "priceFrom": 98,
         "currency": "USD",
         "durationLabel": "25 min",
         "productUrl": "https://www.viator.com/tours/Jacksonville/Private-Transfer-from-Carnival-Port-to-Jacksonville-Airport-JAX/d4373-320728P2085?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -872,7 +872,7 @@
         },
         "rating": 5,
         "reviewCount": 1,
-        "priceFrom": 144.89,
+        "priceFrom": 144.83,
         "currency": "USD",
         "durationLabel": "35 min",
         "productUrl": "https://www.viator.com/tours/Jacksonville/Jacksonville-to-Carnival-Cruise-Port-Jacksonville-Departure-Private-Transfer/d4373-128285P2468?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -927,6 +927,23 @@
         "currency": "USD",
         "durationLabel": "1 hr 30 min",
         "productUrl": "https://www.viator.com/tours/Jacksonville/Luxury-Car-Transfer-Jacksonville-Airport-to-Resorts-at-Sea-Island/d4373-376790P4?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
+      },
+      {
+        "productCode": "376790P11",
+        "title": "Jacksonville Airport Private Lux Car Transfer to Downtown Hotels",
+        "description": "​Experience unparalleled luxury and convenience with our Luxury Black Car Transfer from Jacksonville International Airport (JAX) to downtown Jacksonville hotels. What sets us apart is our commitment to excellence:​ Luxury Late-Model Vehicles: Our fleet consists of meticulously maintained, late-model vehicles, ensuring ",
+        "image": {
+          "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/71/af/f4.jpg",
+          "width": 720,
+          "height": 480,
+          "alt": "Downtown Jacksonville Black Car Transfer to JAX airport"
+        },
+        "rating": 5,
+        "reviewCount": 1,
+        "priceFrom": 139,
+        "currency": "USD",
+        "durationLabel": "45 min",
+        "productUrl": "https://www.viator.com/tours/Jacksonville/JAX-Airport-Lux-Car-Transfer-to-Downtown-Jacksonville-Hotels/d4373-376790P11?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
       },
       {
         "productCode": "365125P2",
@@ -1012,23 +1029,6 @@
         "currency": "USD",
         "durationLabel": "1 hr 45 min",
         "productUrl": "https://www.viator.com/tours/Jacksonville/Mayhem-in-the-Mists-A-Murder-Mystery-Pub-Tour/d4373-201204P3?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
-      },
-      {
-        "productCode": "327594P2",
-        "title": "Electric Bike Tour with Free Application for Navigation",
-        "description": "Electric bike your way around Jacksonville's historic district along the St Johns River. Use our new app for navigation and narration, its like a podcast on wheels. This self-guided experience allows you to explore at your own pace while using one of our electric Art Bikes--all created by local artists. This is the mos",
-        "image": {
-          "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/11/8f/a3/9f.jpg",
-          "width": 720,
-          "height": 480,
-          "alt": "Art Bikes Jax - Electric Bike Experiences"
-        },
-        "rating": 5,
-        "reviewCount": 11,
-        "priceFrom": 50,
-        "currency": "USD",
-        "durationLabel": "3 hours",
-        "productUrl": "https://www.viator.com/tours/Jacksonville/Electric-Bike-Tour-and-FREE-App-for-Navigation/d4373-327594P2?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
       }
     ],
     "port-of-palm-beach": [
