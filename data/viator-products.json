@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T16:03:23.088Z",
+  "fetchedAt": "2026-12-25T16:11:07.936Z",
   "ports": {
     "port-canaveral": [
       {
@@ -48,7 +48,7 @@
         },
         "rating": 5,
         "reviewCount": 3,
-        "priceFrom": 162.25,
+        "priceFrom": 162.6,
         "currency": "USD",
         "durationLabel": "45 min",
         "productUrl": "https://www.viator.com/tours/Cape-Canaveral/Orlando-Departure-Private-Transfers-from-Orlando-City-to-Orlando-Airport-MCO/d22936-85439P936?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -220,7 +220,7 @@
         },
         "rating": 5,
         "reviewCount": 1,
-        "priceFrom": 77.31,
+        "priceFrom": 77.48,
         "currency": "USD",
         "durationLabel": "40 min",
         "productUrl": "https://www.viator.com/tours/Miami/Privat-Transfer-from-Miami-Airport-MIA-to-Port-Everglades/d662-320728P2078?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -345,6 +345,23 @@
         "productUrl": "https://www.viator.com/tours/Miami/Miami-Airport-Luxury-Transportation/d662-116526P69?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
       },
       {
+        "productCode": "5695719P2",
+        "title": "Miami Private Yacht Cruise",
+        "description": "Begin your private yacht tour at the Chamonix Marina in Miami. Board a 55-foot flybridge yacht equipped with air conditioning, a microwave, a music system, a refrigerator, and a cooler. Enjoy the included captain and crew, water, ice, disposable plates, glasses, and cutlery, towels, and a floating mat. Cruise along the",
+        "image": {
+          "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/r/35/68/e5/c7/caption.jpg",
+          "width": 720,
+          "height": 480,
+          "alt": ""
+        },
+        "rating": 5,
+        "reviewCount": 4,
+        "priceFrom": 10,
+        "currency": "USD",
+        "durationLabel": "4 hours",
+        "productUrl": "https://www.viator.com/tours/Miami/Miami-Private-Yacht-Cruise/d662-5695719P2?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
+      },
+      {
         "productCode": "116526P19",
         "title": "Miami Airport Private Transfer To Miami Beach",
         "description": "\"VIP Treatment\" is the ideal solution for both business and leisure travelers who would rather have their city transportation sorted in advance of their trip, ensuring a streamlined door-to-door private car service. If you want to see your driver , car type , confirmation number just download our free App \"Fast Ice usa",
@@ -360,23 +377,6 @@
         "currency": "USD",
         "durationLabel": "5 to 60 mins",
         "productUrl": "https://www.viator.com/tours/Miami/Luxury-Mia-Airport-Private-Transfer-To-Miami-Beach/d662-116526P19?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
-      },
-      {
-        "productCode": "5695719P2",
-        "title": "Miami Private Yacht Cruise",
-        "description": "Begin your private yacht tour at the Chamonix Marina in Miami. Board a 55-foot flybridge yacht equipped with air conditioning, a microwave, a music system, a refrigerator, and a cooler. Enjoy the included captain and crew, water, ice, disposable plates, glasses, and cutlery, towels, and a floating mat. Cruise along the",
-        "image": {
-          "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/r/35/68/e5/c7/caption.jpg",
-          "width": 720,
-          "height": 480,
-          "alt": ""
-        },
-        "rating": 5,
-        "reviewCount": 3,
-        "priceFrom": 10,
-        "currency": "USD",
-        "durationLabel": "4 hours",
-        "productUrl": "https://www.viator.com/tours/Miami/Miami-Private-Yacht-Cruise/d662-5695719P2?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
       },
       {
         "productCode": "34765P6",
@@ -476,7 +476,7 @@
           "alt": ""
         },
         "rating": 5,
-        "reviewCount": 21,
+        "reviewCount": 22,
         "priceFrom": 319,
         "currency": "USD",
         "durationLabel": "1 hr 30 min",
@@ -484,8 +484,8 @@
       },
       {
         "productCode": "5658121P4",
-        "title": "Private Van FLL to Fort Lauderdale Hollywood and Port Everglades",
-        "description": "We offer a reliable, door-to-door private transfer. Skip the long lines and ride in the spacious, clean, and fully air-conditioned Chevrolet Express. We ensure a punctual and comfortable journey with a professional driver who knows Fort Lauderdale, Hollywood, and Port Everglades perfectly. Ideal for families and groups",
+        "title": "Private Van: Fort Lauderdale Hotels, FLL Airport & Cruise Port",
+        "description": "Skip the crowded shared shuttles and long taxi lines with a reliable, private door-to-door transfer connecting Fort Lauderdale hotels, Fort Lauderdale-Hollywood International Airport (FLL), and Port Everglades Cruise Port. Travel comfortably with your entire group in a spacious, fully air-conditioned Chevrolet Express ",
         "image": {
           "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/r/33/22/26/4d/caption.jpg",
           "width": 720,
@@ -632,7 +632,7 @@
         },
         "rating": 5,
         "reviewCount": 2,
-        "priceFrom": 76.22,
+        "priceFrom": 76.39,
         "currency": "USD",
         "durationLabel": "25 min",
         "productUrl": "https://www.viator.com/tours/Tampa/Tampa-Bay-Cruise-Port-to-Tampa-Airport-TPA-Departure-Private-Transfer/d666-128285P2249?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -649,7 +649,7 @@
         },
         "rating": 5,
         "reviewCount": 2,
-        "priceFrom": 37.02,
+        "priceFrom": 37.1,
         "currency": "USD",
         "durationLabel": "25 min",
         "productUrl": "https://www.viator.com/tours/Tampa/Transfer-Taxi-Venice-Airport-Marco-Polo-VCE-Abano-Terme/d666-128285P1?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -666,7 +666,7 @@
         },
         "rating": 5,
         "reviewCount": 2,
-        "priceFrom": 108.89,
+        "priceFrom": 109.13,
         "currency": "USD",
         "durationLabel": "50 min",
         "productUrl": "https://www.viator.com/tours/Tampa/Transfer-Taxi-Venice-Airport-Marco-Polo-Venice-piazzale-Roma-up-to-4-pers/d666-128285P100?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -855,7 +855,7 @@
         },
         "rating": 5,
         "reviewCount": 1,
-        "priceFrom": 98,
+        "priceFrom": 98.22,
         "currency": "USD",
         "durationLabel": "25 min",
         "productUrl": "https://www.viator.com/tours/Jacksonville/Private-Transfer-from-Carnival-Port-to-Jacksonville-Airport-JAX/d4373-320728P2085?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -872,7 +872,7 @@
         },
         "rating": 5,
         "reviewCount": 1,
-        "priceFrom": 144.83,
+        "priceFrom": 145.14,
         "currency": "USD",
         "durationLabel": "35 min",
         "productUrl": "https://www.viator.com/tours/Jacksonville/Jacksonville-to-Carnival-Cruise-Port-Jacksonville-Departure-Private-Transfer/d4373-128285P2468?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -1307,6 +1307,23 @@
         "productUrl": "https://www.viator.com/tours/Key-West/Sandbar-tour-through-the-key-west-backcountry/d661-439057P1?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
       },
       {
+        "productCode": "5626935P2",
+        "title": "Tropical Fruit Hunting Tour at Grimal Grove",
+        "description": "Visit the only Breadfruit Grove in Continental United States! While here, discover the rich history of Grimal Grove and its legendary founder, Adolf Grimal, on a 75–90-minute tropical fruit hunting tour. This engaging experience takes you through the grove where you'll learn about its 70+ year journey of restoration an",
+        "image": {
+          "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/17/10/de/7a.jpg",
+          "width": 720,
+          "height": 480,
+          "alt": ""
+        },
+        "rating": 5,
+        "reviewCount": 37,
+        "priceFrom": 40.85,
+        "currency": "USD",
+        "durationLabel": "1 hr 30 min",
+        "productUrl": "https://www.viator.com/tours/Key-West/Tropical-Fruit-Hunting-Tour-at-Grimal-Grove/d661-5626935P2?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
+      },
+      {
         "productCode": "119664P3",
         "title": "Florida Keys Backcountry Eco Tour from Big Pine Key",
         "description": "This 2 hour Eco Tour will take you by boat to explore the Backcountry of the Florida Keys. We will cruise through the mangrove islands that make up the Backcountry and Great White Heron National Wildlife Refuge. We will slow down and look for marine life and birdlife. Maybe see a turtle or dolphin. We will take you thr",
@@ -1322,23 +1339,6 @@
         "currency": "USD",
         "durationLabel": "2 hours",
         "productUrl": "https://www.viator.com/tours/Key-West/Florida-Keys-Backcountry-Eco-Tour/d661-119664P3?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
-      },
-      {
-        "productCode": "5626935P2",
-        "title": "Tropical Fruit Hunting Tour at Grimal Grove",
-        "description": "Visit the only Breadfruit Grove in Continental United States! While here, discover the rich history of Grimal Grove and its legendary founder, Adolf Grimal, on a 75–90-minute tropical fruit hunting tour. This engaging experience takes you through the grove where you'll learn about its 70+ year journey of restoration an",
-        "image": {
-          "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/17/10/de/7a.jpg",
-          "width": 720,
-          "height": 480,
-          "alt": ""
-        },
-        "rating": 5,
-        "reviewCount": 36,
-        "priceFrom": 40.85,
-        "currency": "USD",
-        "durationLabel": "1 hr 30 min",
-        "productUrl": "https://www.viator.com/tours/Key-West/Tropical-Fruit-Hunting-Tour-at-Grimal-Grove/d661-5626935P2?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
       },
       {
         "productCode": "294583P2",
