@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T15:27:51.370Z",
+  "fetchedAt": "2026-12-27T15:49:18.626Z",
   "ports": {
     "port-canaveral": [
       {
@@ -476,7 +476,7 @@
           "alt": ""
         },
         "rating": 5,
-        "reviewCount": 22,
+        "reviewCount": 23,
         "priceFrom": 319,
         "currency": "USD",
         "durationLabel": "1 hr 30 min",
@@ -493,7 +493,7 @@
           "alt": ""
         },
         "rating": 5,
-        "reviewCount": 15,
+        "reviewCount": 16,
         "priceFrom": 125,
         "currency": "USD",
         "durationLabel": "30 min",
@@ -1145,7 +1145,7 @@
           "alt": "manatee encounter in Jupiter"
         },
         "rating": 5,
-        "reviewCount": 153,
+        "reviewCount": 154,
         "priceFrom": 77,
         "currency": "USD",
         "durationLabel": "1 hr 45 min",
