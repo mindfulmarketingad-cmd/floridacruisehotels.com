@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T15:49:18.626Z",
+  "fetchedAt": "2026-12-28T19:40:29.621Z",
   "ports": {
     "port-canaveral": [
       {
@@ -48,7 +48,7 @@
         },
         "rating": 5,
         "reviewCount": 3,
-        "priceFrom": 162.78,
+        "priceFrom": 162.19,
         "currency": "USD",
         "durationLabel": "45 min",
         "productUrl": "https://www.viator.com/tours/Cape-Canaveral/Orlando-Departure-Private-Transfers-from-Orlando-City-to-Orlando-Airport-MCO/d22936-85439P936?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -220,7 +220,7 @@
         },
         "rating": 5,
         "reviewCount": 1,
-        "priceFrom": 77.56,
+        "priceFrom": 77.29,
         "currency": "USD",
         "durationLabel": "40 min",
         "productUrl": "https://www.viator.com/tours/Miami/Privat-Transfer-from-Miami-Airport-MIA-to-Port-Everglades/d662-320728P2078?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -442,7 +442,7 @@
           "alt": ""
         },
         "rating": 5,
-        "reviewCount": 4,
+        "reviewCount": 5,
         "priceFrom": 29,
         "currency": "USD",
         "durationLabel": "30 min to 55 min",
@@ -476,7 +476,7 @@
           "alt": ""
         },
         "rating": 5,
-        "reviewCount": 23,
+        "reviewCount": 24,
         "priceFrom": 319,
         "currency": "USD",
         "durationLabel": "1 hr 30 min",
@@ -613,7 +613,7 @@
         },
         "rating": 5,
         "reviewCount": 63,
-        "priceFrom": 65,
+        "priceFrom": 48.75,
         "currency": "USD",
         "durationLabel": "4 hours to 1 day",
         "productUrl": "https://www.viator.com/tours/Fort-Lauderdale/Electric-Bike-Rentals/d660-383300P3?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -632,7 +632,7 @@
         },
         "rating": 5,
         "reviewCount": 2,
-        "priceFrom": 76.47,
+        "priceFrom": 76.2,
         "currency": "USD",
         "durationLabel": "25 min",
         "productUrl": "https://www.viator.com/tours/Tampa/Tampa-Bay-Cruise-Port-to-Tampa-Airport-TPA-Departure-Private-Transfer/d666-128285P2249?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -649,7 +649,7 @@
         },
         "rating": 5,
         "reviewCount": 2,
-        "priceFrom": 37.14,
+        "priceFrom": 37.01,
         "currency": "USD",
         "durationLabel": "25 min",
         "productUrl": "https://www.viator.com/tours/Tampa/Transfer-Taxi-Venice-Airport-Marco-Polo-VCE-Abano-Terme/d666-128285P1?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -666,7 +666,7 @@
         },
         "rating": 5,
         "reviewCount": 2,
-        "priceFrom": 109.25,
+        "priceFrom": 108.86,
         "currency": "USD",
         "durationLabel": "50 min",
         "productUrl": "https://www.viator.com/tours/Tampa/Transfer-Taxi-Venice-Airport-Marco-Polo-Venice-piazzale-Roma-up-to-4-pers/d666-128285P100?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -733,7 +733,7 @@
           "alt": ""
         },
         "rating": 5,
-        "reviewCount": 18,
+        "reviewCount": 19,
         "priceFrom": 75,
         "currency": "USD",
         "durationLabel": "1 hr 30 min",
@@ -855,7 +855,7 @@
         },
         "rating": 5,
         "reviewCount": 1,
-        "priceFrom": 98.32,
+        "priceFrom": 97.97,
         "currency": "USD",
         "durationLabel": "25 min",
         "productUrl": "https://www.viator.com/tours/Jacksonville/Private-Transfer-from-Carnival-Port-to-Jacksonville-Airport-JAX/d4373-320728P2085?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -872,7 +872,7 @@
         },
         "rating": 5,
         "reviewCount": 1,
-        "priceFrom": 145.3,
+        "priceFrom": 144.78,
         "currency": "USD",
         "durationLabel": "35 min",
         "productUrl": "https://www.viator.com/tours/Jacksonville/Jacksonville-to-Carnival-Cruise-Port-Jacksonville-Departure-Private-Transfer/d4373-128285P2468?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -963,23 +963,6 @@
         "productUrl": "https://www.viator.com/tours/Jacksonville/Private-Boat-Tours/d4373-365125P2?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
       },
       {
-        "productCode": "208333P12",
-        "title": "Amelia Island Trolley Exploration",
-        "description": "You won't find a better tour on Amelia Island! Step aboard our classic trolley and experience the stories that made Amelia Island unlike anywhere else in America. From the Eight Flags that shaped its rich cultural heritage to the glamour of the “Newport of the South,” you’ll journey through grand architecture, railroad",
-        "image": {
-          "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/r/33/6f/11/3a/caption.jpg",
-          "width": 720,
-          "height": 480,
-          "alt": ""
-        },
-        "rating": 5,
-        "reviewCount": 44,
-        "priceFrom": 48.15,
-        "currency": "USD",
-        "durationLabel": "1 hr 30 min",
-        "productUrl": "https://www.viator.com/tours/Jacksonville/Amelia-Island-Trolley-Exploration/d4373-208333P12?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
-      },
-      {
         "productCode": "86889P1",
         "title": "Lofton Creek Kayaking Trip with Professional Guide",
         "description": "Paddle Northeast Florida's most popular kayak trip with the safest and most professional outfitters in the area. Lofton Creek is scenic and suitable for all ages and experience levels. Whether you are a beginner or an experienced paddler, Lofton Creek's flora and fauna always create a memorable experience. You won't mi",
@@ -1029,6 +1012,23 @@
         "currency": "USD",
         "durationLabel": "1 hr 45 min",
         "productUrl": "https://www.viator.com/tours/Jacksonville/Mayhem-in-the-Mists-A-Murder-Mystery-Pub-Tour/d4373-201204P3?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
+      },
+      {
+        "productCode": "327594P2",
+        "title": "Electric Bike Tour with Free Application for Navigation",
+        "description": "Electric bike your way around Jacksonville's historic district along the St Johns River. Use our new app for navigation and narration, its like a podcast on wheels. This self-guided experience allows you to explore at your own pace while using one of our electric Art Bikes--all created by local artists. This is the mos",
+        "image": {
+          "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/11/8f/a3/9f.jpg",
+          "width": 720,
+          "height": 480,
+          "alt": "Art Bikes Jax - Electric Bike Experiences"
+        },
+        "rating": 5,
+        "reviewCount": 11,
+        "priceFrom": 50,
+        "currency": "USD",
+        "durationLabel": "3 hours",
+        "productUrl": "https://www.viator.com/tours/Jacksonville/Electric-Bike-Tour-and-FREE-App-for-Navigation/d4373-327594P2?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
       }
     ],
     "port-of-palm-beach": [
@@ -1101,23 +1101,6 @@
         "productUrl": "https://www.viator.com/tours/West-Palm-Beach/Sandbar-Cruise-Cruisin-Tikis-2-hours/d24204-5652687P3?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
       },
       {
-        "productCode": "214602P1",
-        "title": "Jupiter Private Yacht Cruise with Captain/Stewardess",
-        "description": "Experience the serenity of cruising the waterways of Jupiter on a private yacht charter. Jupiter Island is home to some of Florida’s most stunning and exclusive waterfront estates. The giant banyan trees and crystal clear turquoise waters combined with the balmy South Florida breeze sets the perfect backdrop for a day ",
-        "image": {
-          "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/09/9f/05/fd.jpg",
-          "width": 720,
-          "height": 480,
-          "alt": ""
-        },
-        "rating": 5,
-        "reviewCount": 11,
-        "priceFrom": 1950,
-        "currency": "USD",
-        "durationLabel": "4 hours",
-        "productUrl": "https://www.viator.com/tours/West-Palm-Beach/Cruise-Luxury-51-Sea-Ray-Palm-Beach-Jupiter/d24204-214602P1?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
-      },
-      {
         "productCode": "384372P12",
         "title": "Peanut Island Swim & Sightseeing Cruise Adventure - PRIVATE TOUR",
         "description": "Cruise the beautiful waterways of West Palm Beach aboard the Flying Lady on this relaxing Peanut Island Swim Cruise. Your expert captain provides light narration along the way, pointing out Palm Beach landmarks, waterfront homes, and passing mega-yachts as you head toward the island. Once at Peanut Island, enjoy time t",
@@ -1146,7 +1129,7 @@
         },
         "rating": 5,
         "reviewCount": 154,
-        "priceFrom": 77,
+        "priceFrom": 69.3,
         "currency": "USD",
         "durationLabel": "1 hr 45 min",
         "productUrl": "https://www.viator.com/tours/West-Palm-Beach/Paddle-Boarding-Eco-Adventure-Tour-MacArthur-State-Park-Singer-Island/d24204-169427P2?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -1235,6 +1218,23 @@
         "currency": "USD",
         "durationLabel": "3 hours",
         "productUrl": "https://www.viator.com/tours/West-Palm-Beach/Peanut-Island-Sandbar-and-Swim-Tour/d24204-69044P15?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
+      },
+      {
+        "productCode": "5556342P1",
+        "title": "Hands On Cocktail Class Experience in West Palm Beach",
+        "description": "Join us for a 90 minute cocktail journey where you become the star behind the bar! Guided by Vincent’s expert tips and charming French accent, you’ll craft 3 show-stopping cocktails that combine premium spirits, handcrafted syrups, and fresh ingredients. - Start with the art of pouring and mastering pro-level technique",
+        "image": {
+          "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/73/c8/9c.jpg",
+          "width": 720,
+          "height": 480,
+          "alt": "Fun, Flavor, and Friends: A Cocktail Experience to Remember!"
+        },
+        "rating": 5,
+        "reviewCount": 57,
+        "priceFrom": 95,
+        "currency": "USD",
+        "durationLabel": "1 hr 30 min",
+        "productUrl": "https://www.viator.com/tours/West-Palm-Beach/Hands-On-Cocktail-Class-Experience-in-West-Palm-Beach/d24204-5556342P1?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
       }
     ],
     "key-west": [
@@ -1266,7 +1266,7 @@
           "alt": ""
         },
         "rating": 5,
-        "reviewCount": 6,
+        "reviewCount": 7,
         "priceFrom": 88.53,
         "currency": "USD",
         "durationLabel": "1 hr 45 min",
