@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T18:25:39.385Z",
+  "fetchedAt": "2026-12-31T16:55:55.127Z",
   "ports": {
     "port-canaveral": [
       {
@@ -48,7 +48,7 @@
         },
         "rating": 5,
         "reviewCount": 3,
-        "priceFrom": 161.28,
+        "priceFrom": 160.83,
         "currency": "USD",
         "durationLabel": "45 min",
         "productUrl": "https://www.viator.com/tours/Cape-Canaveral/Orlando-Departure-Private-Transfers-from-Orlando-City-to-Orlando-Airport-MCO/d22936-85439P936?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -69,6 +69,23 @@
         "currency": "USD",
         "durationLabel": "1 hour to 8 hours",
         "productUrl": "https://www.viator.com/tours/Cape-Canaveral/Day-Trip-to-NASA-Kennedy-Space-Center-Visitors-Complex/d22936-143313P10?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
+      },
+      {
+        "productCode": "371850P26",
+        "title": "Port Canaveral to Kennedy Space Center Tour then to MCO Airport",
+        "description": "Arriving at Port Canaveral early, but there’s a lengthy space of time in between before your flight time? This tour to Kennedy Space Center is just for you. We’ll pick you up from your cruise terminal or your hotel at Port/Cocoa Beach and start the journey to Kennedy Space Center. While enjoying your tour, we'll keep y",
+        "image": {
+          "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/r/32/ba/bd/43/caption.jpg",
+          "width": 720,
+          "height": 480,
+          "alt": ""
+        },
+        "rating": 5,
+        "reviewCount": 1,
+        "priceFrom": 340,
+        "currency": "USD",
+        "durationLabel": "2 hours to 5 hours",
+        "productUrl": "https://www.viator.com/tours/Cape-Canaveral/Tour-from-Port-Canaveral-to-Kennedy-Space-Center-to-MCO-Airport/d22936-371850P26?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
       },
       {
         "productCode": "5587628P4",
@@ -139,23 +156,6 @@
         "productUrl": "https://www.viator.com/tours/Orlando/Private-Port-Canaveral-Transfer-to-from-Orlando-or-Disney-Hotel/d663-371850P12?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
       },
       {
-        "productCode": "143313P15",
-        "title": "One Way Private Transfers from Orlando Airport to Port Canaveral",
-        "description": "Our launch crews are standing by to schedule you and your family’s journey to all Disney, Royal Caribbean, and Carnival Cruise Ships in Port Canaveral. We are not a shared shuttle service, we are a private, dedicated car service that operates on your schedules. Our US veteran-owned small business is ready to commit to ",
-        "image": {
-          "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/0e/ab/b0/cc.jpg",
-          "width": 720,
-          "height": 480,
-          "alt": ""
-        },
-        "rating": 4.83871,
-        "reviewCount": 62,
-        "priceFrom": 85,
-        "currency": "USD",
-        "durationLabel": "2 hours",
-        "productUrl": "https://www.viator.com/tours/Cape-Canaveral/Private-Full-Size-Van-7-to-14-pax-from-Port-Canaveral-to-MCO-Orlando-Airport/d22936-143313P15?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
-      },
-      {
         "productCode": "458736P1",
         "title": "Private Luxury SUV: MCO Airport to Port Canaveral & Cocoa Beach",
         "description": "• Stress Free Communication: 24 to 48 hours before your trip, we will text or email to confirm your flight number, cruise terminal or hotel address and exact pickup time. • Live Flight Tracking: Whether your flight lands early or gets delayed, we track your arrival in real time and adjust your pickup automatically at n",
@@ -220,7 +220,7 @@
         },
         "rating": 5,
         "reviewCount": 1,
-        "priceFrom": 76.85,
+        "priceFrom": 76.64,
         "currency": "USD",
         "durationLabel": "40 min",
         "productUrl": "https://www.viator.com/tours/Miami/Privat-Transfer-from-Miami-Airport-MIA-to-Port-Everglades/d662-320728P2078?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -493,7 +493,7 @@
           "alt": ""
         },
         "rating": 5,
-        "reviewCount": 24,
+        "reviewCount": 28,
         "priceFrom": 319,
         "currency": "USD",
         "durationLabel": "1 hr 30 min",
@@ -632,7 +632,7 @@
         },
         "rating": 5,
         "reviewCount": 2,
-        "priceFrom": 75.77,
+        "priceFrom": 75.56,
         "currency": "USD",
         "durationLabel": "25 min",
         "productUrl": "https://www.viator.com/tours/Tampa/Tampa-Bay-Cruise-Port-to-Tampa-Airport-TPA-Departure-Private-Transfer/d666-128285P2249?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -649,7 +649,7 @@
         },
         "rating": 5,
         "reviewCount": 2,
-        "priceFrom": 36.8,
+        "priceFrom": 36.7,
         "currency": "USD",
         "durationLabel": "25 min",
         "productUrl": "https://www.viator.com/tours/Tampa/Transfer-Taxi-Venice-Airport-Marco-Polo-VCE-Abano-Terme/d666-128285P1?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -666,7 +666,7 @@
         },
         "rating": 5,
         "reviewCount": 2,
-        "priceFrom": 108.24,
+        "priceFrom": 107.94,
         "currency": "USD",
         "durationLabel": "50 min",
         "productUrl": "https://www.viator.com/tours/Tampa/Transfer-Taxi-Venice-Airport-Marco-Polo-Venice-piazzale-Roma-up-to-4-pers/d666-128285P100?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -855,7 +855,7 @@
         },
         "rating": 5,
         "reviewCount": 1,
-        "priceFrom": 97.42,
+        "priceFrom": 97.15,
         "currency": "USD",
         "durationLabel": "25 min",
         "productUrl": "https://www.viator.com/tours/Jacksonville/Private-Transfer-from-Carnival-Port-to-Jacksonville-Airport-JAX/d4373-320728P2085?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -872,7 +872,7 @@
         },
         "rating": 5,
         "reviewCount": 1,
-        "priceFrom": 143.97,
+        "priceFrom": 143.56,
         "currency": "USD",
         "durationLabel": "35 min",
         "productUrl": "https://www.viator.com/tours/Jacksonville/Jacksonville-to-Carnival-Cruise-Port-Jacksonville-Departure-Private-Transfer/d4373-128285P2468?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
@@ -927,23 +927,6 @@
         "currency": "USD",
         "durationLabel": "1 hr 30 min",
         "productUrl": "https://www.viator.com/tours/Jacksonville/Luxury-Car-Transfer-Jacksonville-Airport-to-Resorts-at-Sea-Island/d4373-376790P4?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
-      },
-      {
-        "productCode": "376790P11",
-        "title": "Jacksonville Airport Private Lux Car Transfer to Downtown Hotels",
-        "description": "​Experience unparalleled luxury and convenience with our Luxury Black Car Transfer from Jacksonville International Airport (JAX) to downtown Jacksonville hotels. What sets us apart is our commitment to excellence:​ Luxury Late-Model Vehicles: Our fleet consists of meticulously maintained, late-model vehicles, ensuring ",
-        "image": {
-          "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/71/af/f4.jpg",
-          "width": 720,
-          "height": 480,
-          "alt": "Downtown Jacksonville Black Car Transfer to JAX airport"
-        },
-        "rating": 5,
-        "reviewCount": 1,
-        "priceFrom": 139,
-        "currency": "USD",
-        "durationLabel": "45 min",
-        "productUrl": "https://www.viator.com/tours/Jacksonville/JAX-Airport-Lux-Car-Transfer-to-Downtown-Jacksonville-Hotels/d4373-376790P11?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
       },
       {
         "productCode": "365125P2",
@@ -1007,7 +990,7 @@
           "alt": ""
         },
         "rating": 5,
-        "reviewCount": 14,
+        "reviewCount": 15,
         "priceFrom": 30,
         "currency": "USD",
         "durationLabel": "1 hr 45 min",
@@ -1029,6 +1012,23 @@
         "currency": "USD",
         "durationLabel": "3 hours",
         "productUrl": "https://www.viator.com/tours/Jacksonville/Electric-Bike-Tour-and-FREE-App-for-Navigation/d4373-327594P2?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
+      },
+      {
+        "productCode": "5534190P1",
+        "title": "Jacksonville Jet Ski Adventure on the Ortega River",
+        "description": "Exclusive Ortega River Exploration Choose a 1-hour jet ski ride or a 2-hour guided tour on Jacksonville’s Ortega River. Select your duration and departure when you book. Premium Jet Skis Ride top-of-the-line Yamaha VX WaveRunners, offering comfort, reliability, and high performance. Tailored Adventures Cruise at your o",
+        "image": {
+          "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/14/f6/62/1c.jpg",
+          "width": 720,
+          "height": 480,
+          "alt": ""
+        },
+        "rating": 5,
+        "reviewCount": 8,
+        "priceFrom": 145,
+        "currency": "USD",
+        "durationLabel": "1 hour",
+        "productUrl": "https://www.viator.com/tours/Jacksonville/1-Hour-Jet-Ski-Rental-in-Jacksonville-FL-Evolution-Jetsports/d4373-5534190P1?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
       }
     ],
     "port-of-palm-beach": [
@@ -1239,23 +1239,6 @@
     ],
     "key-west": [
       {
-        "productCode": "3800P29",
-        "title": "Hula Hank's Key West Tiki Sunset Cruise",
-        "description": "Imagine gliding over gentle waves aboard the Lazy Lady, a 53-foot, one of a kind tiki boat. Soak in the vibrant colors of an iconic Key West sunset - hues of orange, pink and purple. Sip on ice-cold beverages prepared by your friendly crew while the warm sea breeze carries the sounds of island music and laughter. The a",
-        "image": {
-          "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/68/d5/17.jpg",
-          "width": 720,
-          "height": 480,
-          "alt": ""
-        },
-        "rating": 5,
-        "reviewCount": 8,
-        "priceFrom": 59.95,
-        "currency": "USD",
-        "durationLabel": "1 hr 30 min",
-        "productUrl": "https://www.viator.com/tours/Key-West/Key-West-Tipsy-Tiki-Sunset-Cruise/d661-3800P29?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
-      },
-      {
         "productCode": "5395P14",
         "title": "Key West Night Cruise aboard Schooner America 2.0",
         "description": "Join us aboard Schooner America 2.0 in Key West for a fun night time experience. During this night cruise in Key West, guests can enjoy unobstructed views of the sweeping night sky and a fun adventure in Key West at night. Please note there are different options for this experience. Select departures will have live nar",
@@ -1441,6 +1424,23 @@
         "currency": "USD",
         "durationLabel": "2 hours",
         "productUrl": "https://www.viator.com/tours/Key-West/Maxwells-Live-Music-Tour-Key-West/d661-192946P2?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
+      },
+      {
+        "productCode": "22117P8",
+        "title": "Key West Private Charter: Sandbar and Snorkeling",
+        "description": "This private charter is designed for a relaxed, flexible day on the water, perfect for groups who want a casual, unstructured experience. Instead of a formal, guided eco-tour, this trip offers a more laid-back vibe, allowing you to create your own adventure. Connect with Key West's abundant wildlife as you cruise the w",
+        "image": {
+          "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/12/e3/2a/c3.jpg",
+          "width": 720,
+          "height": 480,
+          "alt": ""
+        },
+        "rating": 5,
+        "reviewCount": 20,
+        "priceFrom": 950,
+        "currency": "USD",
+        "durationLabel": "4 hours",
+        "productUrl": "https://www.viator.com/tours/Key-West/Private-Charter-6-Passenger-Sandbar-Snorkel-Dolphins/d661-22117P8?mcid=42383&pid=P00320180&medium=api&api_version=2.0"
       }
     ]
   }
